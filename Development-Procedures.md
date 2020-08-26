@@ -8,7 +8,7 @@ In subsequent phases (go back on failure of a step):
 1. Developer tests his work.
 1. Developer commits the changes and pushes the commit to origin.
 1. Developer uses `bash` script `push_to_test` to clone the working branch to the `test` branch.
-1. Developer uses `git pull` to get the code to bested on the other machine.
+1. Developer uses `git pull` to get the code to be tested on the other machine.
 1. Developer tests his work on the other machine.
 1. Developer creates a pull request in Github
 1. Developer links the pull request to the issue.
