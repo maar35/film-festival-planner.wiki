@@ -19,3 +19,4 @@ In subsequent phases (go back on failure of a step):
 1. Github Automation will move the pull request and the issue to `Done`.
 
 A procedure to create a test plan may be added later.
+Also the procedure could be extended to include Hot Fixes, Feature Branches and solving technical debt.
