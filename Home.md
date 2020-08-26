@@ -9,7 +9,7 @@ It holds agreements on how to work and documents the code.
 Like the code it is in progress.
 
 ## [Agreements](https://github.com/maar35/film-festival-planner/wiki/Agreements)
-[Agreements](https://github.com/maar35/film-festival-planner/wiki/Agreements)
+Team agreements for one.
 
 ## Documentation
 Work in progress, no link yet.
