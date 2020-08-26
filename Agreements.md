@@ -6,3 +6,4 @@ My "agreements" (will) address coding standards, development procedures, includi
 ## Coding Standards
 
 ## Development Procedures
+[Development Procedures](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures)
