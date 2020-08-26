@@ -1,0 +1,8 @@
+Agreements are made by and for a team, which is me.
+Still good to have rules, document them, and thus encourage to stick with them.
+
+My "agreements" (will) address coding standards, development procedures, including review and test procedures.
+
+## Coding Standards
+
+## Development Procedures
