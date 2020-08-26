@@ -7,4 +7,4 @@ My "agreements" (will) address coding standards, development procedures, includi
 Work in progress, no link yet.
 
 ## [Development Procedures](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures)
-Procedures how to code, test and deploy.
+Procedures how to test, review and deploy.
