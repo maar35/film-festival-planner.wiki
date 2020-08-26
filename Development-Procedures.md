@@ -17,3 +17,5 @@ In subsequent phases (go back on failure of a step):
 1. Developer resolves the conversations.
 1. Developer merges the pull request into the `master` branch.
 1. Github Automation will move the pull request and the issue to `Done`.
+
+A procedure to create a test plan may be added later.
