@@ -1,14 +1,14 @@
 Check if the following actions work as expected:
 - Navigate to another day
-- Click to open a Screen Info dialog
+- Click to open a Screening Info dialog
 - Go to another screening of the same film
 - Click the Film Info button
 - Close the popover and the dialog using <esc>
 - Open the Planner dialog
-- Create a planning if 
+- Create a planning if not existing
 - Open the Not Planned Films Analyser
 - Outline a Film
-- Outline all screenings - only attended screenings should be displayed
+- Outline all screenings to that film - only attended screenings should be displayed
 - Go to one of the displayed screenings
 - From the Screening Info dialog, go to another screening
 - Close the Screening Info and Analyser dialogs
@@ -19,6 +19,7 @@ Check if the following actions work as expected:
 - Start typing - Controls should be disabled
 - Hit <esc> - Controls should be re-enabled
 - Hit <tab> a few times, enter a valid new rating and hit ,tab> again - Control should be disabled and re-enabled
+- Update a rating with an illegal value - alert should be given in any way that editing is ended
 - Select multiple films and combine the titles
 - Get film info from the resulting title
 - Go to a screening of the combined title, which is not the standard title - the rating should be the same for all combined films
