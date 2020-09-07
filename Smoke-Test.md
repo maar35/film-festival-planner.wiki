@@ -1,0 +1,29 @@
+Check if the following actions work as defined:
+- Navigate to another day
+- Click to open a Screen Info dialog
+- Go to another screening of the same film
+- Click the Film Info button
+- Close the popover and the dialog using <esc>
+- Open the Planner dialog
+- Create a planning if 
+- Open the Not Planned Films Analyser
+- Outline a Film
+- Outline all screenings - only attended screenings should be displayed
+- Go to one of the displayed screenings
+- From the Screening Info dialog, go to another screening
+- Close the Screening Info and Analyser dialogs
+- Open the Film Ratings dialog
+- Scroll horizontal and Vertical to see that all descriptions are filled
+- Select a film by starting to type its title (preferably one with only 0-ratings)
+- Hit <enter> to activate a rating field - Controls should remain enabled as they were
+- Start typing - Controls should be disabled
+- Hit <esc> - Controls should be re-enabled
+- Hit <tab> a few times, enter a valid new rating and hit ,tab> again - Control should be disabled and re-enabled
+- Select multiple films and combine the titles
+- Get film info from the resulting title
+- Go to a screening of the combined title, which is not the standard title - the rating should be the same for all combined films
+- Open the Film Ratings dialog again
+- Select all films and open the Download Film Info dialog
+- Find films with film info error, url error and parse errors
+- Select multiple films among which some with url and parse errors
+- Open the Download Film Info dialog and visit the web sites
