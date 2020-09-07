@@ -1,4 +1,4 @@
-Check if the following actions work as defined:
+Check if the following actions work as expected:
 - Navigate to another day
 - Click to open a Screen Info dialog
 - Go to another screening of the same film
