@@ -15,10 +15,10 @@ Check if the following actions work as expected:
 - Open the Film Ratings dialog
 - Scroll horizontal and Vertical to see that all descriptions are filled
 - Select a film by starting to type its title (preferably one with only 0-ratings)
-- Hit <enter> to activate a rating field - Controls should remain enabled as they were
+- Hit `enter` to activate a rating field - Controls should remain enabled as they were
 - Start typing - Controls should be disabled
-- Hit <esc> - Controls should be re-enabled
-- Hit <tab> a few times, enter a valid new rating and hit ,tab> again - Control should be disabled and re-enabled
+- Hit `esc` - Controls should be re-enabled
+- Hit `tab` a few times, enter a valid new rating and hit `tab` again - Control should be disabled and re-enabled
 - Update a rating with an illegal value - alert should be given in any way that editing is ended
 - Select multiple films and combine the titles
 - Get film info from the resulting title
