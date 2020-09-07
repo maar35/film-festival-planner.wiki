@@ -28,4 +28,4 @@ Check if the following actions work as expected:
 - Select all films and open the Download Film Info dialog
 - Find films with film info error, url error and parse errors
 - Select multiple films among which some with url and parse errors
-- Open the Download Film Info dialog and visit the web sites
+- Open the Download Film Info dialog and visit the web sites - the original selection should be restored when film info is updated in the table
