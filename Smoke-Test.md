@@ -24,7 +24,7 @@ Check if the following actions work as expected:
 - Get film info from the resulting title
 - Go to a screening of the combined title, which is not the standard title - the rating should be the same for all combined films
 - Open the Film Ratings dialog again
-- Uncombine the combined titles
+- Uncombine the combined titles - film ratings should be the same as before combining
 - Select all films and open the Download Film Info dialog
 - Find films with film info error, url error and parse errors
 - Select multiple films among which some with url and parse errors
