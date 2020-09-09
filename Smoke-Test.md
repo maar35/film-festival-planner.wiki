@@ -3,7 +3,7 @@ Check if the following actions work as expected:
 - Click to open a Screening Info dialog
 - Go to another screening of the same film
 - Click the Film Info button
-- Close the popover and the dialog using <esc>
+- Close the popover and the dialog using `esc`
 - Open the Planner dialog
 - Create a planning if not existing
 - Open the Not Planned Films Analyser
