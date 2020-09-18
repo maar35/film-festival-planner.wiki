@@ -1,4 +1,5 @@
-Check if the following actions work as expected:
+Check if the following actions work as expected.
+Use controls, keyboard equivalents and menu items randomly.
 - Navigate to another day
 - Click to open a Screening Info dialog
 - Go to another screening of the same film
