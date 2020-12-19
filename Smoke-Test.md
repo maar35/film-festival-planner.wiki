@@ -36,7 +36,5 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Uncombine the combined titles - film ratings should be the same as before combining
 
 #### Download Film Info
-1. Select all films and open the Download Film Info dialog
-1. Find films with film info error, url error and parse errors
-1. Select multiple films among which some with url and parse errors
-1. Open the Download Film Info dialog and visit the web sites - the original selection should be restored when film info is updated in the table
+1. Select all films
+1. The Download Film Info button should still be disabled
