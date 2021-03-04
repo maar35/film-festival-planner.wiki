@@ -3,7 +3,7 @@ Still good to have rules, document them, and thus encourage to stick with them.
 
 My "agreements" (will) address coding standards, development procedures, including review and test procedures.
 
-## Coding Standards
+## [Coding Standards](https://github.com/maar35/film-festival-planner/wiki/Coding-Standards)
 Work in progress, please follow link to see where we are now.
 
 ## [Development Procedures](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures)
