@@ -1,12 +1,20 @@
 Check if the following actions work as expected.
 Use controls, keyboard equivalents and menu items randomly.
 
-### General
+### Day Schemes
+
+#### General
 1. Navigate to another day
 1. Click to open a Screening Info dialog
 1. Go to another screening of the same film
 1. Click the Film Info button
 1. Close the popover and the dialog using `esc`
+
+#### Movable Screenings
+1. Recognize an on-demand screening by its availability bar in the click pad
+1. Move the on-demand screening one day
+1. Move an on-demand screening within the day
+1. Try to move an on-demand screening beyond its availability window
 
 ### Planning
 1. Open the Planner dialog
