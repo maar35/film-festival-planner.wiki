@@ -13,3 +13,8 @@ Generally follow Microsoft's guidelines.
 Concerns the Loader Project.
 
 Follow [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/).
+
+## Bash Coding Standards
+Concerns the Loader Project.
+
+Follow [Google Bash Style Guide](https://google.github.io/styleguide/shellguide.html).
