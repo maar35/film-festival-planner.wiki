@@ -1,13 +1,15 @@
 This will be much better in future.
 For now an agreement is covered concerning variable names in C#.
 
-## Planner Project Coding Standards
-All code is in C#.
+## C# Coding Standards
+Concerns the Planner Project.
 Generally follow Microsoft's guidelines.
 
 ### Variable names
 1. Variable names must be self explanatory
 1. Only exceptions are `x` and `y` (generally accepted as coordinate names), and `w` for width and `h` for height (agreed upon by the team)
 
-## Loader Project Coding Standards
-To be developed.
+## Python Coding Standards
+Concerns the Loader Project.
+
+Follow [PEP 8 Guidelines](https://www.python.org/dev/peps/pep-0008/).
