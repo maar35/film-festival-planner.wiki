@@ -12,4 +12,4 @@ Generally follow Microsoft's guidelines.
 ## Python Coding Standards
 Concerns the Loader Project.
 
-Follow [PEP 8 Guidelines](https://www.python.org/dev/peps/pep-0008/).
+Follow [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/).
