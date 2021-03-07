@@ -28,6 +28,8 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Close the Screening Info and Analyser dialogs
 
 ### Film Rating Dialog
+
+#### General
 1. Open the Film Ratings dialog
 1. Scroll horizontal and Vertical to see that all descriptions are filled
 1. Select a film by starting to type its title (preferably one with only 0-ratings)
