@@ -15,6 +15,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Move the on-demand screening one day
 1. Move an on-demand screening within the day
 1. Try to move an on-demand screening beyond its availability window
+1. Try to move an on-line screening (which is not on-demand)
 
 ### Planning
 1. Open the Planner dialog
