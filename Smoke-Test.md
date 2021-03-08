@@ -25,7 +25,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Outline all screenings to that film - only attended screenings should be displayed
 1. Go to one of the displayed screenings
 1. From the Screening Info dialog, go to another screening
-1. Close the Screening Info and Analyser dialogs
+1. Close the Screening Info dialog
 
 ### Film Rating Dialog
 
