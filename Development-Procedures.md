@@ -1,4 +1,13 @@
-In the end, here will be descriptions of test, review and deploy procedures.
+In the end, here will be descriptions of documentation, test, review and deploy procedures.
+
+## Documentation Procedure
+The documentation should be updated at least every time a new feature is added.
+This means that every issue labeled `enhancement` must have a checkbox "Update documentation".
+
+The documentation is functional (for the time being).
+No instructions how to use functionalities should be documented.
+The user interface should be intuitive enough to work with without instructions.
+Functionality can be discovered by browsing through the menu structure, because every functionality should have both a direct visual trigger and a keyboard equivalent which is linked to a menu item.
 
 ## Test Procedure
 Testing in this project means that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
