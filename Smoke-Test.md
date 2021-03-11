@@ -22,7 +22,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Create a planning if not existing
 1. Open the Not Planned Films Analyser
 1. Outline a Film
-1. Outline all screenings to that film - only attended screenings should be displayed
+1. Outline all screenings to that film - only attended or on-demand screenings should be displayed
 1. Go to one of the displayed screenings
 1. From the Screening Info dialog, go to another screening
 1. Close the Screening Info dialog
