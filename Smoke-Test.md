@@ -7,8 +7,8 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Navigate to another day
 1. Click to open a Screening Info dialog
 1. Go to another screening of the same film
-1. Click the Film Info button
-1. Close the popover and the dialog using `esc`
+1. Display the Film Info
+1. Close the popover and the dialog
 
 #### Movable Screenings
 1. Recognize an on-demand screening by its availability bar in the click pad
@@ -36,7 +36,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Hit `enter` to activate a rating field - Controls should remain enabled as they were
 1. Start typing - Controls should be disabled
 1. Hit `esc` - Controls should be re-enabled
-1. Hit `tab` a few times, enter a valid new rating and hit `tab` again - Controls should be disabled and re-enabled
+1. Enter a valid new rating and commit - Controls should be disabled and re-enabled
 1. Update a rating with an illegal value - alert should be given in any way that editing is ended
 
 #### Combine Titles
