@@ -5,7 +5,7 @@ Use controls, keyboard equivalents and menu items randomly.
 
 #### General
 1. Navigate to another day
-1. Click to open a Screening Info dialog
+1. Open a Screening Info dialog
 1. Go to another screening of the same film
 1. Display the Film Info
 1. Close the popover and the dialog
