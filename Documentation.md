@@ -38,4 +38,4 @@ The Planner is entirely written in C#.
     * Get the full film info stored in the app
     * Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
     * Undo combining of titles
-* To plan screenings bases on the ratings given by the film fans
+* To plan screenings based on the ratings given by the film fans
