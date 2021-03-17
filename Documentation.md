@@ -19,7 +19,7 @@ The Planner is entirely written in C#.
 
 ### Planner Responsibility
 * To visually display the screenings
-  * Screenings are arranged in schema's per day
+  * Screenings are arranged in schema's per day, this is the main view
   * Each screening is represented by a label
     * Horizontal orientation of a screening labels indicate start- and end time
     * Vertical position of screening labels indicate the screen 
@@ -33,4 +33,9 @@ The Planner is entirely written in C#.
       * Whether screening is automatically programmed
       * Availability of on-demand screenings 
 * To allow all registered film fans to rate the films
+  * Rating films is done in table view that can be triggers from the main view
+  * From the Film Rating view, it is also possible to:
+    * Get the full film info stored in the app
+    * Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
+    * Undo combining of titles
 * To plan screenings bases on the ratings given by the film fans
