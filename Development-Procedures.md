@@ -2,7 +2,7 @@ In the end, here will be descriptions of documentation, test, review and deploy 
 
 ## Documentation Procedure
 The documentation should be updated at least every time a new feature is added.
-This means that every issue labeled `enhancement` or `kaizen` must have a checkbox "Update documentation".
+This means that every issue labeled `enhancement`, `epic` or `kaizen` must have a checkbox "Update documentation".
 
 The documentation is functional (for the time being).
 
