@@ -3,7 +3,7 @@ In the end, here will be descriptions of documentation, test, review and deploy 
 ## Planning Procedure
 Just one agreement yet here:
 Epic stories should be implemented using Milestones.
-This means that the 'epic` label will be decommissioned.
+This means that the `epic` label will be decommissioned.
 
 ## Documentation Procedure
 The documentation should be updated at least every time a new feature is added.
