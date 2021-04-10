@@ -46,6 +46,10 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Open the Film Ratings dialog again
 1. Uncombine the combined titles - film ratings should be the same as before combining
 
-#### Download Film Info
-1. Select all films
-1. The Download Film Info button should still be disabled
+#### Visit Film Web Site
+1. Select multiple films
+1. The Visit Film Web Site button should be disabled
+1. Select one film
+1. The Visit Film Website button should be active
+1. The Visit Film Website button should have a tool tip that mentions the selected film
+1. Open a website from either the Rating Dialog, a Day Scheme, the Film Info dialog, the Screening Info dialog or the Analyzer dialog
