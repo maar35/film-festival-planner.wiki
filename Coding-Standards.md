@@ -1,5 +1,10 @@
 This will be much better in future.
-For now an agreement is covered concerning variable names in C#.
+For now an agreement is covered concerning variable names.
+
+## General naming agreements
+#### `combination program` vs `compilation program`
+Use `combination` since the term should in the end include pre-film + main film combinations and combinations of e.g. multiple short films in one main program.
+The use of `compilation` is allowed when distinction between the above two cases is needed.
 
 ## C# Coding Standards
 Concerns the Planner Project.
