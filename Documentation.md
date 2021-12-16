@@ -17,7 +17,7 @@ The Loader is written in Python, with, for some festivals, the help of Bash scri
 * Provide unique and unchanging identifiers for:
   * Films
   * Screens
-* Provide functionality as described here
+* Provide functionality as described [here](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility)
 
 ## Planner
 The Planner is entirely written in C#.
