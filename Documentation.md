@@ -30,7 +30,7 @@ The Planner is entirely written in C#.
     * Vertical position of screening labels indicate the screen 
     * Label colors indicate attendance status
   * Each screening label has a click pad attached to the left of it
-    * Clicking screening click pads selects the screening and triggers a Screening Info [dialog|https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities]
+    * Clicking screening click pads selects the screening and triggers a Screening Info [dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
     * Click pads visually indicate
       * Film fan ratings
       * Warnings
