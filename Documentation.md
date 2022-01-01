@@ -38,7 +38,7 @@ The Planner is entirely written in C#.
       * Whether screening is automatically programmed
       * Availability of on-demand screenings 
 * To allow all registered film fans to rate the films
-  * Rating films is done in table view that can be triggers from the main view
+  * Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog) that can be triggered from the main view
   * From the Film Rating view, it is also possible to:
     * Get the full film info stored in the app
     * Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
