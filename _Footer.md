@@ -1,1 +1,1 @@
-Wiki of both the [Planner Project](https://github.com/maar35/film-festival-planner/projects/1) en the [Loader Project](https://github.com/maar35/film-festival-planner/projects/2)
+Wiki of both the [Planner Project](https://github.com/maar35/film-festival-planner/projects/1) and the [Loader Project](https://github.com/maar35/film-festival-planner/projects/2)
