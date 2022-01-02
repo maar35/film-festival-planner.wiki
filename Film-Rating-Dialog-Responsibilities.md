@@ -12,3 +12,4 @@ The Film Rating Dialog allows the user to pick a film from the complete list of 
   - Combined films can be uncombined
 - Provide a link to the selected film's website
 - Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader
+- Provide tooltips on controls that may need explanation. For the time being, only the *Visit Website* button has it.
