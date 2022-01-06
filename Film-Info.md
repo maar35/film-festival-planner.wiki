@@ -1,5 +1,7 @@
 # Functionality concerning Film Info
 ## Accessing Film Info
+Film Info is displayed in the [Film Info Dialog](). This is called form the following places.
+* From the [Screening View]() (Daily Program View)
 * From the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
 * From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 
