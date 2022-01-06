@@ -5,5 +5,5 @@ This includes a link to the film's web page.
 It comes in two appearances:
 * Modal dialog
   * Displays full functionality
-* Sheet form [Screening Info Dialog]()
+* Sheet from [Screening Info Dialog]()
   * Can't have controls, these must be available in the calling dialog.
