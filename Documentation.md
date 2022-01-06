@@ -38,7 +38,7 @@ The Planner is entirely written in C#.
       * Whether screening is automatically programmed
       * Availability of on-demand screenings
 * To allow displaying information on films
-  * Film Information is displayed in the [Film Info Dialog]()
+  * Film Information is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 * To allow all registered film fans to rate the films
   * Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities) that can be triggered from the main view
   * From the Film Rating view, it is also possible to:
