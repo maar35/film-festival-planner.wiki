@@ -40,7 +40,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Update a rating with an illegal value - alert should be given in any way that editing is ended
 
 #### Combine Titles
-1. Select multiple films and combine the titles
+1. Select multiple films that have screenings and combine the titles
 1. Get film info from the resulting title
 1. Go to a screening of the combined title, which is not the standard title - the rating should be the same for all combined films
 1. Open the Film Ratings dialog again
