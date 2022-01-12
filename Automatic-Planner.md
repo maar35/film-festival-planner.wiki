@@ -13,12 +13,13 @@ Plannable screenings are [sorted](https://github.com/maar35/film-festival-planne
 
 ### Plannable screenings
 A screening is considered if it:
-- Is not attended by me.
-- Has enough travel time to adjacent screenings that are attended by me.
-- Is not sold out.
-- Is not screened in a physical location when option `VisitPhysical` is off.
+- Is screened when I am available
+- Is not attended by me
+- Has enough travel time to adjacent screenings that are attended by me
+- Is not sold out
+- Is not screened in a physical location when option `VisitPhysical` is off
 
-### Order of selecting screenings
+### Sorting order of selecting screenings
 Plannable screenings are considered in this order:
 - Is attended by friend (preferred).
 - Film is not attended by me in another screening. 
