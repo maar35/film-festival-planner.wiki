@@ -23,20 +23,7 @@ The Loader is written in Python, with, for some festivals, the help of Bash scri
 The Planner is entirely written in C#.
 
 ### Planner Responsibility
-* To visually display the screenings
-  * Screenings are arranged in schema's per day, this is the main view
-  * Each screening is represented by a label
-    * Horizontal orientation of a screening labels indicate start- and end time
-    * Vertical position of screening labels indicate the screen 
-    * Label colors indicate attendance status
-  * Each screening label has a click pad attached to the left of it
-    * Clicking screening click pads selects the screening and triggers a [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
-    * Click pads visually indicate
-      * Film fan ratings
-      * Warnings
-      * Ticket status
-      * Whether screening is automatically programmed
-      * Availability of on-demand screenings
+* To [visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
 * To allow displaying information on films
   * Film Information is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 * To allow all registered film fans to rate the films
