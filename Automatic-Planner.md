@@ -6,7 +6,22 @@
 
 ## Way of working
 Only films are considered which have rating equal to or higher than `FilmRating.LowestSuperRating`.
-Only films are considered the are Plannable ([see below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)).
-Plannable screenings are [sorted]() and then set to `Attended by me` if that's still possible.
+
+Only films are considered that are Plannable ([see below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)).
+
+Plannable screenings are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
+
 ### Plannable screenings
+A screening is considered if it:
+- Is not attended by me.
+- Has enough travel time to adjacent screenings that are attended by me.
+- Is not sold out.
+- Is not screened in a physical location when option `VisitPhysical` is off.
+
 ### Order of selecting screenings
+Plannable screenings are considered in this order:
+- Is attended by friend (preferred).
+- Film is not attended by me in another screening. 
+- Number of screenings of the film (prefer less screenings).
+- Screening is OnDemand.
+- StartTime (walk through screenings reversed synchronically).
