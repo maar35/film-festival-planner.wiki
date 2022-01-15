@@ -6,7 +6,7 @@ This includes a link to the film's web page.
 ## Appearance
 The Film Info "dialog" comes in two appearances.
 ### Modal dialog
-Provides full functionality
+Provides full functionality, including a list of the films screenings, which click pads linked to the representation in its day scheme.
 
 ### Sheet
 From [Screening Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities), Film Info is displayed in a sheet.
