@@ -1,6 +1,6 @@
 # Automatic Planner
 ## Responsibilities
-- Automatically set screenings to *Attend by me*, based on the ratings given to films.
+- Automatically set screenings to `Attend by me`, based on the ratings given to films.
 - To visually mark automatically planned screenings.
 - Being able to undo the automatic planner.
 
@@ -13,16 +13,28 @@ Plannable screenings are [sorted](https://github.com/maar35/film-festival-planne
 
 ### Plannable screenings
 A screening is considered if it:
-- Is screened when I am available (not considered in OnDemand films)
+- Is screened when I am available (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
 - Is not attended by me
-- Has enough travel time to adjacent screenings that are attended by me (not considered in OnDemand films)
+- Has enough travel time to adjacent screenings that are attended by me (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
 - Is not sold out
 - Is not screened in a physical location when option `VisitPhysical` is off
 
 ### Sorting order of selecting screenings
 Plannable screenings are considered in this order.
 - Is attended by friend (preferred).
-- Screening has status `Free`, meaning that screening doesn't overlap a screening attended by me (or hasn't enough travel time), screening is not attended by a friend, film is not attended by me in another screening. 
+- Screening has status `Free`, meaning that screening doesn't overlap a screening attended by me (or hasn't enough travel time), screening is not attended by a friend, and film is not attended by me in another screening. 
 - Number of screenings of the film (prefer less screenings).
 - Screening is OnDemand.
 - StartTime (walk through screenings from the last screening on the last Festival day backward).
+
+### OnDemand screenings
+OnDemand screenings are OnLine screenings which can be viewed in a specific time window.
+
+In the app, this means that they can be moved within that window within a day scheme and possibly between day schemes.
+
+Because they can be moved, the automatic planner has different selection criteria.
+
+When being planned, an OnDemand screening is handled as follows.
+- If it's Plannable at its time window starttime, attend it there.
+- If not move it to the latest time within its time window.
+- If it's not Plannable at its latest time slot, try moving it backward in time until it fits or can't be moved.
