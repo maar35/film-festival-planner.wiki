@@ -1,7 +1,7 @@
 # Automatic Planner
 ## Responsibilities
 - Automatically set screenings to `Attend by me`, based on the ratings given to films.
-- To mark automatically planned screenings, so that they can be made visually recognizable in the [Screenings View] and the [Film Info Dialog].
+- To mark automatically planned screenings, so that they can be made visually recognizable in the [Screenings View] and the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities).
 - Being able to undo the automatic planning.
 
 ## Way of working
