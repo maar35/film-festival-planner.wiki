@@ -1,16 +1,40 @@
 # Responsibilities of the Film Rating Dialog
-The Film Rating Dialog allows the user to pick a film from the complete list of films screened in the festival and enter ratings for his- or herself and friends.
+The Film Rating Dialog allows the user to pick a film from the complete list of films screened in the festival.
+The user can then enter ratings for his- or herself and friends.
 
-- Display all films
-  - With title, duration, ratings and description
-- Allow rating management
+## Responsibilities
+The Film Rating Dialog responsibilities are:
+- [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#display-all-films)
+- [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#allow-rating-management)
+- [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#redirecting-to-film-information)
+- [Allow sorting and filtering](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#allow-sorting-and-filtering)
+- [Support finding by typing](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#support-finding-by-typing)
+- [Provide tooltips on controls that may need explanation](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#redirecting-to-film-information)
+
+### Display all films
+Films are displayed with title, duration, number of screenings, ratings and description.
+
+### Allow rating management
   - Allows entering and changing ratings of all registered film fans
   - Ratings are checked to be correct when ending editing
-  - Films are sortable on title or rating of each film fan
   - Multiple films can be combined as to guarantee that they have the same ratings
     - Useful if one film has multiple names, like _Riders of Justice_ and _Opening Film: Riders of Justice_
   - Combined films can be uncombined
+
+### Redirecting to film information
 - Provide a link to the selected film's website
-- Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader
-  - This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
-- Provide tooltips on controls that may need explanation. For the time being, only the *Visit Website* button has it.
+- Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
+
+### Allow sorting and filtering
+All columns can be sorted except Description.
+Films without screenings can be filtered out.
+
+### Support finding by typing
+Type match is supported by two methods:
+- The entire film title is matched by typing a few keys
+- Words in the film titles are matched by typing a fes keys
+
+A checkbox allows switching between the two methods.
+
+### Provide tooltips on controls that may need explanation
+For the time being, only the *Visit Website* button has it.
