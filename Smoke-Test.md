@@ -31,6 +31,14 @@ Use controls, keyboard equivalents and menu items randomly.
 
 #### General
 1. Open the Film Ratings dialog
+i. Sort by Rating (or by anything else than Name).
+1. Select one or more films, among which at least one film with screenings
+1. Switch on Hide Screeningless Films - Films with no screenings should disappear
+1. Selected films with screenings should remain selected
+1. Sorting order should not be effected.
+
+#### Ratings
+1. Sort by Name
 1. Select a film by starting to type its title (preferably one with only 0-ratings)
 1. Hit `enter` to activate a rating field - Controls should remain enabled as they were
 1. Start typing - Controls should be disabled
