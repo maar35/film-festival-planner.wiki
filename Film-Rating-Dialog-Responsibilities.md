@@ -26,8 +26,8 @@ Films are displayed with title, duration, number of screenings, ratings and desc
 - Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 
 ### Allow sorting and filtering
-All columns can be sorted except Description.
-Films without screenings can be filtered out.
+- All columns can be sorted except Description
+- Films without screenings can be filtered out
 
 ### Support finding by typing
 Type match is supported by two methods:
