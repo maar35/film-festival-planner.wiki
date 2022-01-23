@@ -6,7 +6,7 @@ The user can then enter ratings for his- or herself and friends.
 The Film Rating Dialog responsibilities are:
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
-- Save ratings
+- [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 - [Allow sorting and filtering](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-sorting-and-filtering)
 - [Support finding by typing](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
@@ -21,6 +21,10 @@ Films are displayed with title, duration, number of screenings, ratings and desc
   - Multiple films can be combined as to guarantee that they have the same ratings
     - Useful if one film has multiple names, like _Riders of Justice_ and _Opening Film: Riders of Justice_
   - Combined films can be uncombined
+
+### Save ratings
+When a rating is changed, the title of the `Done` button changes to `Save`.
+The `save` button saves ratings and writes `RatingsSheet.csv`.
 
 ### Redirecting to film information
 - Provide a link to the selected film's website
