@@ -25,6 +25,7 @@ Films are displayed with title, duration, number of screenings, ratings and desc
 ### Save ratings
 When a rating is changed, the title of the `Done` button changes to `Save`.
 The `save` button saves ratings and writes `RatingsSheet.csv`.
+Also, a user notification is generated.
 
 ### Redirecting to film information
 - Provide a link to the selected film's website
