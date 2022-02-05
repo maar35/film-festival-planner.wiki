@@ -6,13 +6,21 @@ Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-
 * From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 
 ## Film Info elements
-* Short description
+Film Info contains the following elements.
+* [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
 * More elaborate article
-* Screened films if the film is a combination program
-  - Screened Films are linked to a "regular" film, but contain more specific information:
-    - Title
-    - Description
-    - Screened Film Type
-      - Indicates the role in a combination, e.g. *Screened Before* or *Part of Combination Program*
-      - Used to display this role in when Film Info is displayed
+* [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
 * Combination programs in which the film is screened
+
+### Short Description
+The short description is read by the `AZ Parser`.
+The AZ pages of the festival display short, attributed descriptions of the films.
+In the film info description, the attributes are translated into a bold font.
+
+### Screened Films
+Screened Films are linked to a "regular" film, but contain more specific information:
+- Title
+- Description
+- Screened Film Type
+  - Indicates the role in a combination, e.g. *Screened Before* or *Part of Combination Program*
+  - Usage is to display this role in when Film Info is displayed
