@@ -31,7 +31,7 @@ Use controls, keyboard equivalents and menu items randomly.
 
 #### General
 1. Open the Film Ratings dialog
-i. Sort by Rating (or by anything else than Name).
+1. Sort by a rating (or by anything else than Name).
 1. Select one or more films, among which at least one film with screenings
 1. Switch on Hide Screeningless Films - Films with no screenings should disappear
 1. Selected films with screenings should remain selected
