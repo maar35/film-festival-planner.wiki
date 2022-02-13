@@ -5,18 +5,22 @@ The Loader is written in Python, with, for some festivals, the help of Bash scri
 
 ### Loader Responsibility
 * To read the festival websites:
-  * IFFR
-  * NFF
-  * IDFA
-  * Imagine
+  - IFFR
+  - NFF
+  - IDFA
+  - Imagine
 * Return in the format understood by the Planner:
-  * Films list
-  * Film Info XML
-  * Screens list
-  * Screenings list
+  - Films list
+  - Film Info XML
+  - Sections list
+  - Subsections list
+  - Screens list
+  - Screenings list
 * Provide unique and unchanging identifiers for:
-  * Films
-  * Screens
+  - Films
+  - Sections
+  - Subsections
+  - Screens
 * Provide functionality as described [here](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility)
 
 ## Planner
@@ -25,11 +29,11 @@ The Planner is entirely written in C#.
 ### Planner Responsibility
 * To [visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
 * To allow displaying information on films
-  * Film Information is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
+  - Film Information is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 * To allow all registered film fans to rate the films
-  * Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities) that can be triggered from the main view
-  * From the Film Rating view, it is also possible to:
-    * Get the full film info stored in the app
-    * Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
-    * Undo combining of titles
+  - Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities) that can be triggered from the main view
+  - From the Film Rating view, it is also possible to:
+    - Get the full film info stored in the app
+    - Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
+    - Undo combining of titles
 * To [automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
