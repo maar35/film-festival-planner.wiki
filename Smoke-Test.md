@@ -38,7 +38,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Sorting order should not be effected.
 
 #### Ratings
-1. Sort by Name
+1. Sort by Film title
 1. Select a film by starting to type its title (preferably one with only 0-ratings)
 1. Hit `enter` to activate a rating field - Controls should remain enabled as they were
 1. Start typing - Controls should be disabled
