@@ -1,8 +1,10 @@
 # Responsibilities of the Screening Info dialog
 The Screening Info dialog displays and gives access to all information related to the current screening.
-* Display the title of the film that is screened
-* Allow to rate the screened film
-* Display all screenings of the screened film
-* Open the Screening Info dialog of the other screenings
-* Display the [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) of the screened film
-* Provide a link to the web page of the screened film
+- Display the title of the film that is screened
+- Display the subsection of the screened film
+- Provide a tooltip for the subsection which displays the subsection name, description and the section it belongs to
+- Allow to rate the screened film
+- Display all screenings of the screened film
+- Open the Screening Info dialog of the other screenings
+- Display the [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) of the screened film
+- Provide a link to the web page of the screened film
