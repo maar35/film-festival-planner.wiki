@@ -13,7 +13,7 @@ The Film Rating Dialog responsibilities are:
 - [Provide tooltips on controls that may need explanation](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
 ### Display all films
-Films are displayed with title, duration, number of screenings, ratings and description.
+Films are displayed with title, duration, number of screenings, subsection, ratings and description.
 
 ### Allow rating management
   - Allows entering and changing ratings of all registered film fans
@@ -34,6 +34,8 @@ Also, a user notification is generated.
 ### Allow sorting and filtering
 - All columns can be sorted except Description
 - Films without screenings can be filtered out
+- Films with the same subsection can be selected by clicking on the subsection label.
+  When filtering is on, clicking the subsection label will make all films visible again.
 
 ### Support finding by typing
 Type match is supported by two methods:
@@ -43,4 +45,4 @@ Type match is supported by two methods:
 A checkbox allows switching between the two methods.
 
 ### Provide tooltips on controls that may need explanation
-For the time being, only the *Visit Website* button has it.
+For the time being, only the *Visit Website* button has it, plus the *Subsection Labels*
