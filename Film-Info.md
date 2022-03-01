@@ -1,16 +1,22 @@
 # Functionality concerning Film Info
 ## Accessing Film Info
 Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities). This is called form the following places.
-* From the [Screening View]() (Daily Program View)
-* From the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
-* From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
+- From the [Screening View]() (Daily Program View)
+- From the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
+- From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 
 ## Film Info elements
 Film Info contains the following elements.
-* [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
-* More elaborate article
-* [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
-* Combination programs in which the film is screened
+- [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
+- [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
+- More elaborate article
+- [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
+- Combination programs in which the film is screened
+
+## Subsection
+The subsection of the film is displayed in a label on the top right of the pane.
+The label text color indicates the section to which the subsection belongs and corresponds with the colors that the festival uses.
+A tooltip displays the subsection name, description and the section it belongs to.
 
 ### Short Description
 The short description is read by the `AZ Parser`.
