@@ -4,18 +4,8 @@ The Film Festival Planner project consists of two GitHub projects: the Loader an
 The Loader is written in Python, with, for some festivals, the help of Bash scripts.
 
 ### Loader Responsibility
-* To read the festival websites:
-  - IFFR
-  - NFF
-  - IDFA
-  - Imagine
+* To read [festival websites](https://github.com/maar35/film-festival-planner/wiki/Supported-Festivals)
 * Return in the format understood by the Planner:
-  - Films list
-  - Film Info XML
-  - Sections list
-  - Subsections list
-  - Screens list
-  - Screenings list
 * Provide [unique and unchanging identifiers](https://github.com/maar35/film-festival-planner/wiki/Unique-And-Unchanging-Identifiers)
 * Provide functionality as described [here](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility)
 
