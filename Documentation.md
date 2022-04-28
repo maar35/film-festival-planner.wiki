@@ -4,10 +4,10 @@ The Film Festival Planner project consists of two GitHub projects: the Loader an
 The Loader is written in Python, with, for some festivals, the help of Bash scripts.
 
 ### Loader Responsibility
-* To read [festival websites](https://github.com/maar35/film-festival-planner/wiki/Supported-Festivals)
-* Return in the format understood by the Planner:
-* Provide [unique and unchanging identifiers](https://github.com/maar35/film-festival-planner/wiki/Unique-And-Unchanging-Identifiers)
-* Provide functionality as described [here](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility)
+- To read [festival websites](https://github.com/maar35/film-festival-planner/wiki/Supported-Festivals)
+- Return [files](https://github.com/maar35/film-festival-planner/wiki/Data-Delivered-by-Loader) in the format understood by the Planner
+- Provide [unique and unchanging identifiers](https://github.com/maar35/film-festival-planner/wiki/Unique-And-Unchanging-Identifiers)
+- Provide functionality as described [here](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility)
 
 ### Manual actions in the loader
 The loader can't load all information. Find [here](https://github.com/maar35/film-festival-planner/wiki/Manual-Actions-on-Loader-Files) what needs to be done manually.
