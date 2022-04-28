@@ -22,7 +22,8 @@ A screening is considered if it:
 ### Sorting order of selected screenings
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are considered in this order.
 - Is attended by friend (preferred).
-- Screening has status `Free`, meaning that screening doesn't overlap a screening attended by me (or hasn't enough travel time), screening is not attended by a friend, and film is not attended by me in another screening. 
+- Screening has status `Free`, meaning that screening doesn't overlap a screening attended by me (or hasn't enough travel time), screening is not attended by a friend, and film is not attended by me in another screening.
+- Screening has a Q&A (preferred).
 - Number of screenings of the film (prefer less screenings).
 - Screening is [OnDemand](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings).
 - StartTime (walk through screenings from the last screening on the last Festival day backward).
