@@ -11,4 +11,4 @@ The following menus are specific for the planner:
 Using the `Film` menu the user starts up the [Film Rating Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities).
 The rest of the menu items offer access to all of the dialog's features.
 
-If a Combination Program() is selected, or a film that is screened in a Combination program(), the menu also allows you to navigate between Combination Program() and Screened Films().
+If a [Combination Program](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs) is selected, or a film that is screened in a [Combination program](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs), the menu also allows you to navigate between [Combination Program](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs) and Screened Films().
