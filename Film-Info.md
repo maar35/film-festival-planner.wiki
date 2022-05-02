@@ -32,7 +32,7 @@ Screened Films are linked to a "regular" film, but contain more specific informa
   - Usage is to display this role when Film Info is displayed
 
 In Film Info, if a film is screened in another program, the program is displayed.
-When working in the Film Rating Dialog, the combination program can be automatically selected in the list from the `Film` menu.
+When working in the Film Rating Dialog, the combination program can be automatically selected in the list from the [Film Menu](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#film-menu).
 
 ### Combination Programs
 Film Festivals may combine films in several ways:
@@ -41,4 +41,4 @@ Film Festivals may combine films in several ways:
 - Combination of two films, e.g. two mid-length features
 
 In the Film Info, for each Combination Program, all films that are screened in the program, are displayed.
-When working in the Film Rating Dialog, any screened film can be automatically selected in the list from the `Film` menu.
+When working in the Film Rating Dialog, any screened film can be automatically selected in the list from the [Film Menu](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#film-menu).
