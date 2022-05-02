@@ -11,7 +11,7 @@ Film Info contains the following elements.
 - [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
 - More elaborate article
 - [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
-- Combination programs in which the film is screened
+- [Combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs) in which the film is screened
 
 ### Subsection
 The subsection of the film is displayed in a label on the top right of the pane.
