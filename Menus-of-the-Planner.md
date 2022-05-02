@@ -8,5 +8,7 @@ The following menus are specific for the planner:
 - Navigate
 
 ## Film
-The `Film` menu starts up the Film Rating Dialog(), and offers access to all of the dialog's features.
+Using the `Film` menu the user starts up the [Film Rating Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities).
+The rest of the menu items offer access to all of the dialog's features.
+
 If a Combination Program() is selected, or a film that is screened in a Combination program(), the menu also allows you to navigate between Combination Program() and Screened Films().
