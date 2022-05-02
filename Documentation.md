@@ -22,7 +22,7 @@ The Planner is entirely written in C#.
 * To allow all registered film fans to rate the films
   - Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities) that can be triggered from the main view
   - From the Film Rating view, it is also possible to:
-    - Get the full film info stored in the app
+    - Display the full film info as stored in the app
     - Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
     - Undo combining of titles
 * To [automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
