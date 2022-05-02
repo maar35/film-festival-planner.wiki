@@ -1,0 +1,12 @@
+# Menus that access Festival Planner features
+The user can discover features of the Planner by looking into the menus.
+
+The following menus are specific for the planner:
+- [Film](https://github.com/maar35/film-festival-planner/wiki#film)
+- Screening
+- Plan
+- Navigate
+
+## Film
+The `Film` menu starts up the Film Rating Dialog(), and offers access to all of the dialog's features.
+If a Combination Program() is selected, or a film that is screened in a Combination program(), the menu also allows you to navigate between Combination Program() and Screened Films().
