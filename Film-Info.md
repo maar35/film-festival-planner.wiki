@@ -13,7 +13,7 @@ Film Info contains the following elements.
 - [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
 - Combination programs in which the film is screened
 
-## Subsection
+### Subsection
 The subsection of the film is displayed in a label on the top right of the pane.
 The label text color indicates the section to which the subsection belongs and corresponds with the colors that the festival uses.
 A tooltip displays the subsection name, description and the section it belongs to.
@@ -29,4 +29,16 @@ Screened Films are linked to a "regular" film, but contain more specific informa
 - Description
 - Screened Film Type
   - Indicates the role in a combination, e.g. *Screened Before* or *Part of Combination Program*
-  - Usage is to display this role in when Film Info is displayed
+  - Usage is to display this role when Film Info is displayed
+
+In Film Info, if a film is screened in another program, the program is displayed.
+When working in the Film Rating Dialog, the combination program can be automatically selected in the list from the `Film` menu.
+
+### Combination Programs
+Film Festivals may combine films in several ways:
+- Main film and extra film (most often screened before the main film)
+- Compilation of shorts
+- Combination of two films, e.g. two mid-length features
+
+In the Film Info, for each Combination Program, all films that are screened in the program, are displayed.
+When working in the Film Rating Dialog, any screened film can be automatically selected in the list from the `Film` menu.
