@@ -24,4 +24,4 @@ The Planner is entirely written in C#.
     - Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
     - Undo combining of titles
 - [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
-- Allow the user to discover functionality by browsing the menus
+- Allow the user to discover functionality by browsing [the menus](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner)
