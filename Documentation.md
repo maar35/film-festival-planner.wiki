@@ -16,13 +16,12 @@ The loader can't load all information. Find [here](https://github.com/maar35/fil
 The Planner is entirely written in C#.
 
 ### Planner Responsibility
-* To [visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
-* To allow displaying information on films
-  - Film Information is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
-* To allow all registered film fans to rate the films
-  - Rating films is done in the [Film Ratings Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities) that can be triggered from the main view
+- [Visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
+- Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
+- Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
   - From the Film Rating view, it is also possible to:
     - Display the full film info as stored in the app
     - Combine titles that refer to the same film (e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
     - Undo combining of titles
-* To [automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
+- [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
+- Allow the user to discover functionality by browsing the menus
