@@ -22,7 +22,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Create a planning if not existing
 1. Open the Not Planned Films Analyser
 1. Outline a Film
-1. Outline all screenings to that film - only attended screenings should be displayed
+1. Outline all screenings to that film - only attended or houseful screenings should be displayed
 1. Go to one of the displayed screenings
 1. From the Screening Info dialog, go to another screening
 1. Close the Screening Info dialog
@@ -35,7 +35,9 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Select one or more films, among which at least one film with screenings
 1. Switch on Hide Screeningless Films - Films with no screenings should disappear
 1. Selected films with screenings should remain selected
-1. Sorting order should not be effected.
+1. Sorting order should not be effected
+1. Click on the `Film` menu. At the bottom one of `Combination Program(s)`, `Screened Films` or `No combinations involved` must be present
+1. If no film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present.
 
 #### Ratings
 1. Sort by Film title
