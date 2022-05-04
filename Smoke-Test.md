@@ -37,7 +37,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Selected films with screenings should remain selected
 1. Sorting order should not be effected
 1. Click on the `Film` menu. At the bottom one of `Combination Program(s)`, `Screened Films` or `No combinations involved` must be present
-1. If no film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present.
+1. If not exactly one film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present.
 
 #### Ratings
 1. Sort by Film title
