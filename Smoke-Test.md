@@ -1,3 +1,8 @@
+# Smoke test
+At the time of this writing, this looks more like a regression test than a smoke test.
+The plan is to start transferring items from this page to the Regression Test page.
+
+## Procedure
 Check if the following actions work as expected.
 Use controls, keyboard equivalents and menu items randomly.
 
@@ -18,8 +23,11 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Try to move an on-line screening (which is not on-demand)
 
 ### Planning
+1. Open the Availability dialog
+1. Make sure some days are unavailable for the film fan we are planning for.
 1. Open the Planner dialog
 1. Create a planning if not existing
+1. Check if the availability is respected
 1. Open the Not Planned Films Analyser
 1. Outline a Film
 1. Outline all screenings to that film - only attended should be displayed
@@ -62,3 +70,8 @@ Use controls, keyboard equivalents and menu items randomly.
 1. The Visit Film Website button should be active
 1. The Visit Film Website button should have a tool tip that mentions the selected film
 1. Open a website from either the Rating Dialog, a Day Scheme, the Film Info dialog, the Screening Info dialog or the Analyzer dialog
+
+## Saving
+1. Check that ratings are automatically saved when committing the Film Rating dialog
+1. Check that availability is automatically saved when committing the Availability dialog
+1. Check if explicitly saving from the `File` Manu works as expected.
