@@ -1,6 +1,6 @@
 # Smoke test
 At the time of this writing, this looks more like a regression test than a smoke test.
-The plan is to start transferring items from this page to the Regression Test page.
+The plan is to start transferring items from this page to the [Regression Test](https://github.com/maar35/film-festival-planner/wiki/Regression-Test) page.
 
 ## Procedure
 Check if the following actions work as expected.
