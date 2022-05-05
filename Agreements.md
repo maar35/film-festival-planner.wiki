@@ -9,5 +9,5 @@ Work in progress, please follow link to see where we are now.
 ## [Development Procedures](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures)
 Procedures how to test, review, deploy and document.
 
-## [Smoke test](https://github.com/maar35/film-festival-planner/wiki/Smoke-Test)
-Describe the smoke test for the project.
+## [Testing](https://github.com/maar35/film-festival-planner/wiki/Testing)
+Describes the tests that are defined for the project.
