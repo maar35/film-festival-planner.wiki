@@ -13,7 +13,7 @@ The Loader is written in Python, with, for some festivals, the help of Bash scri
 The loader can't load all information. Find [here](https://github.com/maar35/film-festival-planner/wiki/Manual-Actions-on-Loader-Files) what needs to be done manually.
 
 ## Planner
-The Planner is entirely written in C#.
+The Planner was entirely written in C#, but is being migrated to Django.
 
 ### Planner Responsibility
 - [Visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
