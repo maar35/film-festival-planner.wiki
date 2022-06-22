@@ -2,6 +2,8 @@
 The Film Rating Dialog allows the user to pick a film from the complete list of films screened in the festival.
 The user can then enter ratings for his- or herself and friends.
 
+The functionality of this dialog is being moved to a Django version.
+
 ## Responsibilities
 The Film Rating Dialog responsibilities are:
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
@@ -14,6 +16,12 @@ The Film Rating Dialog responsibilities are:
 - Display the full film info as stored in the app
 - [Combine titles that refer to the same film](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film)
 - Undo combining of titles
+
+Of these, the following are included in the Django version.
+- [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
+- [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
+- [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
+- [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
 ### Display all films
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
