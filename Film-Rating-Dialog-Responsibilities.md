@@ -11,6 +11,9 @@ The Film Rating Dialog responsibilities are:
 - [Allow sorting and filtering](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-sorting-and-filtering)
 - [Support finding by typing](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
 - [Provide tooltips on controls that may need explanation](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
+- Display the full film info as stored in the app
+- [Combine titles that refer to the same film](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film)
+- Undo combining of titles
 
 ### Display all films
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
@@ -46,3 +49,6 @@ A checkbox allows switching between the two methods.
 
 ### Provide tooltips on controls that may need explanation
 For the time being, only the *Visit Website* button has it, plus the *Subsection Labels*
+
+### Combine titles that refer to the same film
+Different titles that refer to the same film can be combined into one film, e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
