@@ -23,6 +23,11 @@ Of these, the following are included in the Django version.
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
+New responsibilities, only included in the Django version:
+- Users need to login in order to rate films
+- Regular user is associated with a film fan and can only rate films for that fan
+- An admin user can rate for all fans by switching fans, rating films still only possible for the current fan
+
 ### Display all films
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
 
