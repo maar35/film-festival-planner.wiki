@@ -14,6 +14,18 @@ Concerns the Loader Project.
 
 Follow [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/).
 
+## Web Development Coding Standards
+Concerns the (growing) part of the Planner that is being rewritten in Django.
+
+### Provisional rules
+- Use one single base template for all pages in a project
+- Put all static styling in CSS
+- Always have a unique title in the HTML Header
+- Always have a style class `error` with a horribly outstanding color scheme
+- Use `<p3>` for page headers
+  - Sentence case
+  - No terminating point punctuation mark
+
 ## Bash Coding Standards
 Concerns the Loader Project.
 
