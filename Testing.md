@@ -1,6 +1,11 @@
 # Testing
-The described tests and procedures at the time of this writing only covers the Planner.
+At the time of this writing, tests and procedures mostly concern the Planner and in a lesser sense the Loader.
+
+## Planner
 - [Smoke tests](https://github.com/maar35/film-festival-planner/wiki/Smoke-Test)
 - [Regression test](https://github.com/maar35/film-festival-planner/wiki/Regression-Test)
-- Unit tests
+- [Unit tests](https://github.com/maar35/film-festival-planner/wiki/Unit-tests)
 - Functional tests
+
+## Loader
+- Unit tests
