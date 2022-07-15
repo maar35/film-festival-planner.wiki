@@ -7,6 +7,7 @@ This means that the `epic` label will be decommissioned.
 
 ## Documentation Procedure
 The documentation should be updated at least every time a new feature is added.
+
 This means that every issue labeled `enhancement` or `kaizen` must have a checkbox "Update documentation".
 
 The documentation is functional (for the time being).
@@ -16,7 +17,13 @@ The user interface should be intuitive enough to work with without instructions.
 Functionality can be discovered by browsing through the menu structure, because every functionality should have both a direct visual trigger and a keyboard equivalent which is linked to a menu item.
 
 ## Test Procedure
-Testing in this project means that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
+Testing in this project used to mean that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
+
+But, as all of the code and documentation, this is work in progress, see [testing] for currently prescribed testing.
+
+Every issue involving `Python` code must have a checkbox "Add unit tests".
+
+Testing committed code on both machines can still be done:
 Code to de tested will be cloned to the `test` branch, which is remote-tracking from both machines.
 In subsequent phases (go back on failure of a step):
 1. Developer works on an issue.
