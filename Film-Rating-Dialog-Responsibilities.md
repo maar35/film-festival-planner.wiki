@@ -25,7 +25,7 @@ Of these, the following are included in the Django version.
 
 New responsibilities, only included in the Django version:
 - Users need to login in order to rate films
-- Regular user is associated with a film fan and can only rate films for that fan
+- A regular user is associated with a film fan and can only rate films for that fan
 - An admin user can rate for all fans by switching fans, rating films still only possible for the current fan
 
 ### Display all films
