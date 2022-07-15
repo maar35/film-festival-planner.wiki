@@ -19,7 +19,7 @@ Functionality can be discovered by browsing through the menu structure, because 
 ## Test Procedure
 Testing in this project used to mean that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
 
-But, as all of the code and documentation, this is work in progress, see [testing] for currently prescribed testing.
+But, as all of the code and documentation, this is work in progress, see [testing](https://github.com/maar35/film-festival-planner/wiki/Testing) for currently prescribed testing.
 
 Every issue involving `Python` code must have a checkbox "Add unit tests".
 
