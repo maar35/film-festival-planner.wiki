@@ -8,4 +8,4 @@ At the time of this writing, tests and procedures mostly concern the Planner and
 - Functional tests
 
 ## Loader
-- Unit tests
+- [Unit tests](https://github.com/maar35/film-festival-planner/wiki/Unit-tests)
