@@ -6,4 +6,4 @@
   - for `Python` using e.g. the [`unittest`](https://docs.python.org/3/library/unittest.html#module-unittest) module built-in to the Python standard library
 
 ## Loader
-In the Loader, unit testing is implemented using home made test tools. We might consider to migrate those to [`unittest`](https://docs.python.org/3/library/unittest.html#module-unittest)
+In the Loader, unit testing is implemented using home made test tools. We might consider to migrate those to [`unittest`](https://docs.python.org/3/library/unittest.html#module-unittest).
