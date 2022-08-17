@@ -24,9 +24,12 @@ Of these, the following are included in the Django version.
 - [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
 New responsibilities, only included in the Django version:
-- Users need to login in order to rate films
+- [Keep all data needed to rate films in a database](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/keep-data-in-a-database)
+- Require that users login in order to rate films
 - A regular user is associated with a film fan and can only rate films for that fan
 - An admin user can rate for all fans by switching fans, rating films still only possible for the current fan
+- Support loading films and ratings from the festival data directories
+- Keep films and ratings for multiple festivals
 
 ### Display all films
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
@@ -65,3 +68,6 @@ For the time being, only the *Visit Website* button has it, plus the *Subsection
 
 ### Combine titles that refer to the same film
 Different titles that refer to the same film can be combined into one film, e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
+
+### Keep data in a database
+All data that is handled with Django code should be in a database. In the process, also C# code should use that database.
