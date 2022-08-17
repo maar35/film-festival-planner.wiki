@@ -24,7 +24,7 @@ Of these, the following are included in the Django version.
 - [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
 New responsibilities, only included in the Django version:
-- [Keep all data needed to rate films in a database](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/keep-data-in-a-database)
+- [Keep all data needed to rate films in a database](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#keep-data-in-a-database)
 - Require that users login in order to rate films
 - A regular user is associated with a film fan and can only rate films for that fan
 - An admin user can rate for all fans by switching fans, rating films still only possible for the current fan
