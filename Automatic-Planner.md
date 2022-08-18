@@ -9,7 +9,7 @@ Only films are considered which have rating equal to or higher than `FilmRating.
 
 Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings).
 
-Only films are considered that are [Plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)).
+Only films are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)).
 
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
 
@@ -17,7 +17,7 @@ Only films are considered that are [Plannable](https://github.com/maar35/film-fe
 Of course no screenings can be planned for films that have no screenings, but why do such films exist?
 
 These films are screened as part of a combination program.
-For a combination program you can buy tickets, for the individual screened films you can't. It is the responsibility of the *loader*() to guarantee that screened films have no screenings attached.
+For a combination program you can buy tickets, for the individual screened films you can't. It is the responsibility of the [loader](https://github.com/maar35/film-festival-planner/wiki/Loader-Functional-Responsibility) to guarantee that screened films have no screenings attached.
 
 ### Plannable screenings
 A screening is considered if it:
