@@ -26,8 +26,8 @@ Of these, the following are included in the Django version.
 New responsibilities, only included in the Django version:
 - [Keep all data needed to rate films in a database](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#keep-data-in-a-database)
 - Require that users login in order to rate films
-- A regular user is associated with a film fan and can only rate films for that fan
-- An admin user can rate for all fans by switching fans, rating films still only possible for the current fan
+- A regular fan can only rate films for that fan
+- [An admin fan can rate for all fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#an-admin-fan-can-rate-for-all-fans)
 - Support loading films and ratings from the festival data directories
 - Keep films and ratings for multiple festivals
 
@@ -37,9 +37,7 @@ Films are displayed with title, duration, number of screenings, subsection, rati
 ### Allow rating management
   - Allows entering and changing ratings of all registered film fans
   - Ratings are checked to be correct when ending editing
-  - Multiple films can be combined as to guarantee that they have the same ratings
-    - Useful if one film has multiple names, like _Riders of Justice_ and _Opening Film: Riders of Justice_
-  - Combined films can be uncombined
+  - In the Django version, ratings are picked in a dropdown widget and saved immediately
 
 ### Save ratings
 When a rating is changed, the title of the `Done` button changes to `Save`.
@@ -67,7 +65,14 @@ A checkbox allows switching between the two methods.
 For the time being, only the *Visit Website* button has it, plus the *Subsection Labels*
 
 ### Combine titles that refer to the same film
-Different titles that refer to the same film can be combined into one film, e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
+- Different titles that refer to the same film can be combined into one film, e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
+- This guarantees that the combined films get the same ratings
+- Combined films can be uncombined
 
 ### Keep data in a database
 All data that is handled with Django code should be in a database. In the process, also C# code should use that database.
+
+### An admin fan can rate for all fans
+- Each user is associated with one film fan
+- If that film fan is marked as admin, the user can switch to any other fan and rate films on behalf of that fan
+- Rating films is still only possible for one fan, the current fan
