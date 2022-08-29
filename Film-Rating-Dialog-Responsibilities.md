@@ -12,8 +12,8 @@ The Film Rating Dialog responsibilities are:
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
-- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
-- [Redirect to film info]
+- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
+- [Redirect to film info](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-info)
 - [Allow sorting and filtering](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-sorting-and-filtering)
 - [Support finding by typing](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
 - [Provide tooltips on controls that may need explanation](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
@@ -26,7 +26,7 @@ Of the general responsibilities above, the following are included in the Django 
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
-- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
+- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
 
 #### Responsibilities only in Django
 New responsibilities, only included in the Django version:
