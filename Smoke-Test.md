@@ -39,6 +39,8 @@ Use controls, keyboard equivalents and menu items randomly.
 
 #### General
 1. Open the Film Ratings dialog
+1. Sort by Film title
+1. Select a film by starting to type its title (preferably one with only 0-ratings)
 1. Sort by a rating (or by anything else than Name).
 1. Select one or more films, among which at least one film with screenings
 1. Switch on Hide Screeningless Films - Films with no screenings should disappear
@@ -48,13 +50,14 @@ Use controls, keyboard equivalents and menu items randomly.
 1. If not exactly one film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present.
 
 #### Ratings
-1. Sort by Film title
-1. Select a film by starting to type its title (preferably one with only 0-ratings)
-1. Hit `enter` to activate a rating field - Controls should remain enabled as they were
-1. Start typing - Controls should be disabled
-1. Hit `esc` - Controls should be re-enabled
-1. Enter a valid new rating and commit - Controls should be disabled and re-enabled
-1. Update a rating with an illegal value - alert should be given in any way that editing is ended
+Rating management is now moved to the Django app.
+1. Open the Film Ratings dialog
+1. In the Django app add, change or delete one or more ratings
+1. In the Film Ratings dialog sort ratings of the user of whom ratings were changed
+1. Select one or more films, among which preferably a film with changed ratings
+1. Reload the ratings.
+1. Selected films with screenings should remain selected
+1. Sorting order should not be effected
 
 #### Combine Titles
 1. Select multiple films that have screenings and combine the titles
@@ -72,6 +75,11 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Open a website from either the Rating Dialog, a Day Scheme, the Film Info dialog, the Screening Info dialog or the Analyzer dialog
 
 ## Saving
-1. Check that ratings are automatically saved when committing the Film Rating dialog
+Unsaved work is saved when closing a dialog or quitting the app.
 1. Check that availability is automatically saved when committing the Availability dialog
-1. Check if explicitly saving from the `File` Manu works as expected.
+1. Check that screening info is saved when attendances or tickets status is changed in the Screening Info dialog
+1. Check that screening info is saved when combining or uncombining films in the Film Ratings dialog
+1. Change screening info from the Main view (Day Scheme)
+1. Open the Screening Info dialog or the Film Ratings dialog and change more screening info
+1. Check that the Document Edited indicator in the Main view is switched off when the dialog saves the screening info
+1. Check if explicitly saving from the `File` menu works as expected.
