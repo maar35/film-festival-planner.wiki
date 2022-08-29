@@ -54,10 +54,10 @@ The `save` button saves ratings and writes `RatingsSheet.csv`.
 Also, a user notification is generated.
 
 ### Redirect to film website
-- Provide a link to the selected film's website
+Provide a link to the selected film's website
 
 ### Redirect to film info
-- Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
+Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 
 ### Allow sorting and filtering
 - All columns can be sorted except Description
