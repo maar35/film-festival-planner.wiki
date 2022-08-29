@@ -1,10 +1,13 @@
 # Responsibilities of the Film Rating Dialog
-The Film Rating Dialog allows the user to pick a film from the complete list of films screened in the festival.
-The user can then enter ratings for his- or herself and friends.
+The Film Rating Dialog presents the user the complete list of films screened in the festival.
+The lists contains among others duration, ratings and a short description of each film.
+The list can be filtered by subsection (if the current festival supports them).
 
 The functionality of this dialog is being moved to a Django version.
+At the moment of this writing, the user can then enter ratings for his- or herself in the Django version.
 
 ## Responsibilities
+#### Responsibilities independent of version
 The Film Rating Dialog responsibilities are:
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
@@ -17,12 +20,14 @@ The Film Rating Dialog responsibilities are:
 - [Combine titles that refer to the same film](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film)
 - Undo combining of titles
 
-Of these, the following are included in the Django version.
+#### Responsibilities moved to Django
+Of the general responsibilities, the following are included in the Django version.
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
+#### Responsibilities only in Django
 New responsibilities, only included in the Django version:
 - [Keep all data needed to rate films in a database](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#keep-data-in-a-database)
 - Require that users login in order to rate films
@@ -30,6 +35,9 @@ New responsibilities, only included in the Django version:
 - [An admin fan can rate for all fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#an-admin-fan-can-rate-for-all-fans)
 - Support loading films and ratings from the festival data directories
 - Keep films and ratings for multiple festivals
+
+#### Temporary responsibilities in the C# version
+- Load ratings without restarting the application
 
 ### Display all films
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
