@@ -39,15 +39,15 @@ Use controls, keyboard equivalents and menu items randomly.
 
 #### General
 1. Open the Film Ratings dialog
-1. Sort by Film title
-1. Select a film by starting to type its title (preferably one with only 0-ratings)
-1. Sort by a rating (or by anything else than Name).
+1. Sort by a rating (or by anything else than Name)
 1. Select one or more films, among which at least one film with screenings
 1. Switch on Hide Screeningless Films - Films with no screenings should disappear
 1. Selected films with screenings should remain selected
 1. Sorting order should not be effected
+1. Sort by Film title
+1. Select a film by starting to type its title
 1. Click on the `Film` menu. At the bottom one of `Combination Program(s)`, `Screened Films` or `No combinations involved` must be present
-1. If not exactly one film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present.
+1. If not exactly one film is selected or if the Film Rating Dialog is not visible, the extra menu item(s) in `Film` should not be present
 
 #### Ratings
 Rating management is now moved to the Django app.
