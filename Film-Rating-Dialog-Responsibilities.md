@@ -12,7 +12,8 @@ The Film Rating Dialog responsibilities are:
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
-- [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
+- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
+- [Redirect to film info]
 - [Allow sorting and filtering](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-sorting-and-filtering)
 - [Support finding by typing](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
 - [Provide tooltips on controls that may need explanation](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
@@ -21,11 +22,11 @@ The Film Rating Dialog responsibilities are:
 - Undo combining of titles
 
 #### Responsibilities moved to Django
-Of the general responsibilities, the following are included in the Django version.
+Of the general responsibilities above, the following are included in the Django version.
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
-- [Redirecting to film information](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
+- [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirecting-to-film-information)
 
 #### Responsibilities only in Django
 New responsibilities, only included in the Django version:
@@ -52,8 +53,10 @@ When a rating is changed, the title of the `Done` button changes to `Save`.
 The `save` button saves ratings and writes `RatingsSheet.csv`.
 Also, a user notification is generated.
 
-### Redirecting to film information
+### Redirect to film website
 - Provide a link to the selected film's website
+
+### Redirect to film info
 - Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 
 ### Allow sorting and filtering
