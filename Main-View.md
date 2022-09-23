@@ -13,7 +13,7 @@ Screenings are arranged in schema's per day, this is the main view.
 
 ## Screening click pad
 Click pads are used in all views where screenings are displayed:
-- [Daily Schema](https://github.com/maar35/film-festival-planner/wiki/Main-View/_edit#daily-schema)
+- [Daily Schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema)
 - [Screening Info](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities) Dialog
 - [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities) Modal
 - [Warnings Dialog](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-dialog)
