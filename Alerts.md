@@ -1,0 +1,37 @@
+# Alerts
+In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
+These situations are also apparent from symbols displayed on [screening labels] and [click pads], but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
+
+## Warnings dialog
+When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
+
+The Warnings dialog displays a list of all screenings that need alerts.
+
+A screening on the list can be clicked to navigate to it's day schema and open it's Screening Info dialog.
+
+## Screening warnings
+Screening warnings concern unfortunate planned screenings.
+
+Warning types are:
+- Multiple screenings of the same film attended
+- Screenings attended that overlap in time
+- Screening attended that is screened when the film fan is unavailable
+
+In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad] of the screening concerned.
+
+## Ticket problems
+Ticket problems concern the need for, or superfluousness of, tickets for screenings.
+
+The ticket status values are:
+| Ticket Status | `Me` attends | Tickets bought | Frame color |
+|:--------------|:------------:|:--------------:|:------------|
+| `NoTicketsNeeded` | 𐄂 | 𐄂 |        |
+| `MustBuyTickets`  | ✓ | 𐄂 | Purple |
+| `MustSellTickets` | 𐄂 | ✓ | Aqua   | 
+| `TicketsArranged` | ✓ | ✓ |        |
+
+Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
+
+In case of ticket problems, the screenings [click pad] gets a colored frame, Aqua for `MustSellTickets`, Purper for `MustBuyTickets`.
+
+
