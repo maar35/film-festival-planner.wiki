@@ -1,6 +1,6 @@
 # Alerts
 In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
-These situations are also apparent from symbols displayed on [screening labels] and [click pads], but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
+These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads], but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
 
 ## Warnings dialog
 When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
@@ -32,6 +32,6 @@ The ticket status values are:
 
 Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
 
-In case of ticket problems, the screenings [click pad] gets a colored frame, Aqua for `MustSellTickets`, Purper for `MustBuyTickets`.
+In case of ticket problems, the screening's [click pad] gets a colored frame, Purper for `MustBuyTickets`, Aqua for `MustSellTickets`. The [screening label](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) background will be colored Purple or Aqua likewise.
 
 
