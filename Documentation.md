@@ -20,5 +20,6 @@ The Planner was entirely written in C#, but is being migrated to Django.
 - Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 - Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 - [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
+- [Alert](https://github.com/maar35/film-festival-planner/wiki/Main-View) the user on problems
 - Protect the user from quitting the app with [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
 - Allow the user to discover functionality by browsing [the menus](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner)
