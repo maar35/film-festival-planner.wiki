@@ -1,6 +1,6 @@
 # Alerts
 In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
-These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads], but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
+These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad), but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
 
 ## Warnings dialog
 When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
@@ -17,7 +17,7 @@ Warning types are:
 - Screenings attended that overlap in time
 - Screening attended that is screened when the film fan is unavailable
 
-In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad] of the screening concerned.
+In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) of the screening concerned.
 
 ## Ticket problems
 Ticket problems concern the need for, or superfluousness of, tickets for screenings.
@@ -32,6 +32,6 @@ The ticket status values are:
 
 Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
 
-In case of ticket problems, the screening's [click pad] gets a colored frame, Purper for `MustBuyTickets`, Aqua for `MustSellTickets`. The [screening label](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) background will be colored Purple or Aqua likewise.
+In case of ticket problems, the screening's [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) gets a colored frame, Purper for `MustBuyTickets`, Aqua for `MustSellTickets`. The [screening label](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) background will be colored Purple or Aqua likewise.
 
 
