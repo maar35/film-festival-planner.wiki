@@ -16,6 +16,7 @@ Click pads are used in all views where screenings are displayed:
 - Daily Schema
 - [Screening Info](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities) Dialog
 - [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities) Modal
+- [Warning Dialog]()
 - Analyzer
 
 Click pads visually indicate:
