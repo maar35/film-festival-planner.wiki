@@ -24,13 +24,3 @@ Click pads visually indicate:
 * Ticket status
 * Whether screening is automatically programmed
 * Availability of on-demand screenings
-
-### Warning symbol
-Within a click pad, a warning symbol appear in the cases below.
-
-The warning symbol is a yellow triangle with an exclamation mark ⚠︎.
-
-warning types:
-- Multiple screenings of the same film attended
-- Screenings attended that overlap in time
-- Screening attended that is screened when the film fan is unavailable
