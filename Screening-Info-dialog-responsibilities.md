@@ -8,3 +8,4 @@ The Screening Info dialog displays and gives access to all information related t
 - Open the Screening Info dialog of the other screenings
 - Display the [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) of the screened film
 - Provide a link to the web page of the screened film
+- Specify the [screening warning] if any
