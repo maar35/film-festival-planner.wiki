@@ -19,6 +19,8 @@ Warning types are:
 
 In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) of the screening concerned.
 
+If applicable, the warning type is displayed in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
+
 ## Ticket problems
 Ticket problems concern the need for, or superfluousness of, tickets for screenings.
 
