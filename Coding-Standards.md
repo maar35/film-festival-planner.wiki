@@ -9,6 +9,22 @@ Generally follow Microsoft's guidelines.
 1. Variable names must be self explanatory
 1. Only exceptions are `x` and `y` (generally accepted as coordinate names), and `w` for width and `h` for height (agreed upon by the team)
 
+### C# Regions
+Use these regions in this order:
+- `Constants`
+- `Private Variables`
+- `Properties`
+- `Calculated Propreties`
+- `Static Properties`
+- `Constructors`
+- `Override Methods`
+- `Virtual Methods`
+- `Interface Implementations`
+- `Public Methods`
+- `Private Methods`
+- `Custom Actions`
+- `Events`
+
 ## Python Coding Standards
 Concerns the Loader Project.
 
