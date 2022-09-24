@@ -7,7 +7,7 @@ When the Screening Warnings or the Ticket Problems toolbar items are clicked, th
 
 The Warnings dialog displays a list of all screenings that need alerts.
 
-A screening on the list can be clicked to navigate to it's day schema and open it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
+A screening on the list can be clicked to navigate to it's [day schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) and open it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
 
 ## Screening warnings
 Screening warnings concern unfortunate planned screenings.
