@@ -11,6 +11,8 @@ Generally follow Microsoft's guidelines.
 
 ### C# Regions
 Use these regions in this order:
+- `Enumerations`
+- `Nested Classes`
 - `Constants`
 - `Private Variables`
 - `Properties`
