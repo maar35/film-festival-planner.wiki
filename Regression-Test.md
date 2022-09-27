@@ -19,7 +19,7 @@ As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smok
 1. Within the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities), repair an alert situation
 1. Check that these elements are instantaneously adapted:
    1. Screenings within the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
-   1. The labels or tool tips of the toolbar items
+   1. The labels of the toolbar items
    1. Screenings in the [day view](https://github.com/maar35/film-festival-planner/wiki/Main-View)
 1. Select a screening with an alert situation and trigger the [Warnings dialog](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-dialog)
 1. The selected screening should be visible in the scrollview
