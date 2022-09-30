@@ -5,6 +5,7 @@ This includes a link to the film's web page.
 
 ## Appearance
 The Film Info "dialog" comes in two appearances.
+
 ### Modal dialog
 Provides full functionality, including a list of the films screenings, which click pads linked to the representation in its day scheme.
 
