@@ -35,6 +35,7 @@ New responsibilities, only included in the Django version:
 - A regular fan can only rate films for that fan
 - [An admin fan can rate for all fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#an-admin-fan-can-rate-for-all-fans)
 - Support loading films and ratings from the festival data directories
+- User is able to rate films when no screenings are available
 - Keep films and ratings for multiple festivals
 
 #### Temporary responsibilities in the C# version
