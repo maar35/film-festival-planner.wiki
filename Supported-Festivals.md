@@ -9,8 +9,8 @@
 
 | Festival | Parse Techniques    | Uses parse tools |
 |----------|---------------------|------------------|
-| IDFA     | `Enum`              | y |
-| IFFR     | `regex`, `Enum`     | n |
+| IDFA     | `Enum`              | $\color{#00FF00}{yes}$ |
+| IFFR     | `regex`, `Enum`     | $\color{#FF0000}{no}$ |
 | Imagine  | `Enum`              | some |
-| MTMF     | `Enum`              | n |
-| NFF      | `regex`, `Booleans` | n |
+| MTMF     | `Enum`              | $\color{#FF0000}{no}$ |
+| NFF      | `regex`, `Booleans` | $\color{#FF0000}{no}$ |
