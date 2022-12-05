@@ -7,7 +7,7 @@
 
 ## Code status per festival
 
-| Festival | Parse Techniques    | Uses parse tools |
+| Festival | Parse techniques    | Uses parse tools |
 |----------|---------------------|------------------|
 | IDFA     | `Enum`              | $\color{#00CC00}{yes}$ |
 | IFFR     | `regex`, `Enum`     | $\color{#FF0000}{no}$ |
