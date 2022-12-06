@@ -7,10 +7,10 @@
 
 ## Code status per festival
 
-| Festival | Parse techniques    | Uses parse tools |
-|----------|---------------------|:----------------:|
-| IDFA     | `Enum`              | $\color{#00CC00}{yes}$ |
-| IFFR     | `regex`, `Enum`     | $\color{#FF0000}{no}$ |
-| Imagine  | `Enum`              | $\color{#FF8C00}{some}$ |
-| MTMF     | `Enum`              | $\color{#FF0000}{no}$ |
-| NFF      | `regex`, `Booleans` | $\color{#FF0000}{no}$ |
+| Festival | Last supported edition | Parse techniques    | Uses parse tools |
+|----------|:----------------------:|---------------------|:----------------:|
+| IDFA     | 2022                   | `Enum`              | $\color{#00CC00}{yes}$ |
+| IFFR     | 2022                   | `regex`, `Enum`     | $\color{#FF0000}{no}$ |
+| Imagine  | 2022                   | `Enum`              | $\color{#FF8C00}{some}$ |
+| MTMF     | 2022                   | `Enum`              | $\color{#FF0000}{no}$ |
+| NFF      | 2020                   | `regex`, `Booleans` | $\color{#FF0000}{no}$ |
