@@ -25,4 +25,4 @@ The Planner was entirely written in C#, but is being [migrated to Django](https:
 - Allow the user to discover functionality by browsing [the menus](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner)
 
 ## Common
-Find the responsibilities that cover all related projects [here].
+Find the responsibilities that cover all related projects [here](https://github.com/maar35/film-festival-planner/wiki/Common-Responsibilities).
