@@ -1,2 +1,2 @@
 # Common Responsibilities
-All projects, technically 
+All projects, technically three, the `FilmFestivalPlanner.sln` C# project, the `FilmFestivalLoader` python project and the `FilmRatings` Django project, have one common source of data, the YAML file `~/Projects/FilmFestivalPlanner/Configs/common.yml`.
