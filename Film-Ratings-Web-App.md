@@ -1,4 +1,4 @@
-# Film Ratings Web App
+# Film Ratings Project
 The planner project includes an interface to allow users to rate films.
 It was initially a table view written in C# but is now being migrated to Django.
 
