@@ -1,18 +1,30 @@
 # Film Ratings Project
-The planner project includes an interface to allow users to rate films.
+The [planner project](https://github.com/maar35/film-festival-planner/wiki/Documentation#planner) includes an interface to allow users to rate films.
 It was initially a table view written in C# but is now being migrated to Django.
 
 This page describes the Film Ratings project in Django.
 
 ## Responsibilities of the apps within the Film Ratings project
 ### Admin
+Free with Django, this app allows the project administrator to maintain the users and the data in all tables.
 
 ### Authentication
+Responsible for access of users to the Film Rating apps.
 
 ### Festivals
+Allows users to switch to their festival of choice.
 
 ### Film list
+Allows users to rate the films in the current festival.
+An admin user can also dump the ratings for use in the C# version.
 
 ### Loader
+Responsable for allowing an admin user to
+- Load films and ratings
+- Load festival sections and subsections
+
+### Sections
+Keeps the festival sections and their subsections.
 
 ### Exercises
+Where it all began. Only still there to steal code from.
