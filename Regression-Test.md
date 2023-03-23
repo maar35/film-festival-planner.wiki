@@ -20,11 +20,11 @@ As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smok
 1. Check that [these elements](https://github.com/maar35/film-festival-planner/wiki/Regression-Test#verify-updating-of-ui) are instantaneously updated
 1. Select a screening with an alert situation and trigger the [Warnings dialog](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-dialog)
 1. The selected screening should be visible in the scrollview
-1. Resolve a [ticket problem](https://github.com/maar35/film-festival-planner/wiki/Alerts#ticket-problems) of a screening in the current day scheme using the `Tickets` checkboxes
+1. Resolve a [ticket problem](https://github.com/maar35/film-festival-planner/wiki/Alerts#ticket-problems) of a screening in the current [daily schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) using the `Tickets` checkboxes
 1. Check that [these elements](https://github.com/maar35/film-festival-planner/wiki/Regression-Test#verify-updating-of-ui) are instantaneously updated 
-1. Resolve a [ticket problem](https://github.com/maar35/film-festival-planner/wiki/Alerts#ticket-problems) of a screening that is not visible in the current day scheme using the `Tickets` checkboxes
+1. Resolve a [ticket problem](https://github.com/maar35/film-festival-planner/wiki/Alerts#ticket-problems) of a screening that is not visible in the current [daily schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) using the `Tickets` checkboxes
 1. Check that [these elements](https://github.com/maar35/film-festival-planner/wiki/Regression-Test#verify-updating-of-ui) are instantaneously updated
-1. Go to the fixed screening by clicking it, and verify if it is fixed in it's day scheme
+1. Go to the fixed screening by clicking it, and verify if it is fixed in it's daily schema
 1. Resolve all alert situations
 1. The Screening Warnings and Ticket Problems toolbar items should be disabled and correctly display the situation in labels and tool tips.
 1. In the `Screenings` menu, the `Show Screening Warnings` menu item should be disabled.
