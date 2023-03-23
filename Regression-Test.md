@@ -3,7 +3,7 @@
 ### Technical note
 Tests are being transferred from the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smoke-Test) page got this page, so that in the end we have a few good smoke tests and a covering set of regression tests.
 
-New test should be included on this page initially.
+New tests should be included on this page initially.
 
 ### Test procedure
 As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smoke-Test), randomly use menu items, buttons and keyboard shortcuts to activate the required actions.
@@ -17,12 +17,16 @@ As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smok
 1. In the [Warnings dialog](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-dialog), click a screening
 1. The screening should become visible and it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities) should appear
 1. Within the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities), repair an alert situation
-1. Check that these elements are instantaneously adapted:
-   1. Screenings within the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
-   1. The labels of the toolbar items
-   1. Screenings in the [day view](https://github.com/maar35/film-festival-planner/wiki/Main-View)
+1. Check that [these elements] are instantaneously updated
 1. Select a screening with an alert situation and trigger the [Warnings dialog](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-dialog)
 1. The selected screening should be visible in the scrollview
+1. Resolve a [ticket problem](https://github.com/maar35/film-festival-planner/wiki/Alerts#ticket-problems) using the `Tickets` checkboxes
+1. Check that [these elements] are instantaneously updated 
 1. Resolve all alert situations
 1. The Screening Warnings and Ticket Problems toolbar items should be disabled and correctly display the situation in labels and tool tips.
 1. In the `Screenings` menu, the `Show Screening Warnings` menu item should be disabled.
+
+### Verify updating of UI
+1. Screenings within the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
+1. The labels of the toolbar items
+1. Screenings in the [day view](https://github.com/maar35/film-festival-planner/wiki/Main-View)
