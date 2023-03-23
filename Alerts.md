@@ -12,6 +12,8 @@ A screening in the list can be clicked to navigate to it's [day schema](https://
 To the right of each screening in the list is checkbox labeled 'Tickets' with the same effect as the 'Tickets bought' checkbox in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
 This allows ticket problems to be solved within the Warnings dialog.
 
+When changing the ticket status, the user is protected against [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
+
 ## Screening warnings
 Screening warnings concern unfortunate planned screenings.
 
