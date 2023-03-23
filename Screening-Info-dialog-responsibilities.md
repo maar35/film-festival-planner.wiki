@@ -3,6 +3,8 @@ The Screening Info dialog displays and gives access to all information related t
 - Display the title of the film that is screened
 - Display the subsection of the screened film
 - Provide a tooltip for the subsection which displays the subsection name, description and the section it belongs to
+- Allow to toggle whether tickets have been bought for this screening
+- Allow to toggle whether the screening is sold out
 - Allow to rate the screened film
 - Display all screenings of the screened film
 - Open the Screening Info dialog of the other screenings
