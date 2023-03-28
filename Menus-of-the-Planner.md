@@ -4,7 +4,7 @@ The user can discover features of the Planner by looking into the menus.
 The following menus are specific for the planner:
 - [Film Menu](https://github.com/maar35/film-festival-planner/wiki#film)
 - Screening Menu
-- Program Menu
+- [Program Menu](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#program-menu)
 - Navigate Menu
 
 ## Film Menu
@@ -15,6 +15,13 @@ If a [Combination Program](https://github.com/maar35/film-festival-planner/wiki/
 
 ## Program Menu
 The Program menu has the following menu items.
-- [Planner]
+- Planner
+  - Fires up the [Automatic Planner](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner)
 - Analyzer
-- Fan Availability 
+  - Displays an outline view intended to help understand why high rated films were not planned.
+  - Supports three level of outlining
+    - Unplanned films with rating 8 or higher
+    - Screenings of those films
+    - Attended screenings that block the outlined screening form being planned
+- Fan Availability
+  - Presents a dialog in which the availability per day of the festival can be administrated
