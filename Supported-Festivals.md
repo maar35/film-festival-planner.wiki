@@ -12,5 +12,5 @@
 | IDFA     | 2022                   | `Enum`              | $\color{#00CC00}{yes}$ |
 | IFFR     | 2023                   | `regex`, `Enum`     | $\color{#00CC00}{yes}$ |
 | Imagine  | 2022                   | `Enum`              | $\color{#FF8C00}{some}$ |
-| MTMF     | 2022                   | `Enum`              | $\color{#FF0000}{no}$ |
+| MTMF     | 2023                   | `Enum`              | $\color{#FF8C00}{some}$ |
 | NFF      | 2020                   | `regex`, `Booleans` | $\color{#FF0000}{no}$ |
