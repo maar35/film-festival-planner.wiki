@@ -9,7 +9,7 @@ Only films are considered which have rating equal to or higher than `FilmRating.
 
 Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings).
 
-Only films are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)).
+Only films are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings).
 
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
 
@@ -23,6 +23,7 @@ For a combination program you can buy tickets, for the individual screened films
 A screening is considered if it:
 - Is screened when I am available (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
 - Is not attended by me
+- Screens in an eligible [theater].
 - Has enough travel time to adjacent screenings that are attended by me (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
 - Is not sold out
 - Is not screened in a physical location when option `VisitPhysical` is off
