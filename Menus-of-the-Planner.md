@@ -24,9 +24,11 @@ Fires up the [Automatic Planner](https://github.com/maar35/film-festival-planner
 Displays an outline view intended to help understand why high rated films were not planned.
 
 Supports three levels of outlining:
-  - Unplanned films with rating 8 or higher
-  - Screenings of those films
-  - Attended screenings that block the outlined screening from being planned
+1. Unplanned films with rating 8 or higher
+1. Screenings of those films
+1. Attended screenings that block the outlined screening from being planned
+
+The third level can be absent, e.g. when `Me` is not available for the outlined screening of the unplanned film.
 
 ### Fan Availability
 Presents a dialog in which the availability per day of the festival can be administrated
