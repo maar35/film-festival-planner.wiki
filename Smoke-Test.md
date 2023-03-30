@@ -28,7 +28,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Open the Planner dialog
 1. Create a planning if not existing
 1. Check if the availability is respected
-1. Open the Not Planned Films Analyser
+1. Open the [Not Planned Films Analyzer](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer)
 1. Outline a Film
 1. Outline all screenings to that film - only attended should be displayed
 1. Go to one of the displayed screenings
