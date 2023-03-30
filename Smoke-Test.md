@@ -7,7 +7,6 @@ Check if the following actions work as expected.
 Use controls, keyboard equivalents and menu items randomly.
 
 ### Day Schemes
-
 #### General
 1. Navigate to another day
 1. Open a Screening Info dialog
@@ -22,21 +21,7 @@ Use controls, keyboard equivalents and menu items randomly.
 1. Try to move an on-demand screening beyond its availability window
 1. Try to move an on-line screening (which is not on-demand)
 
-### Planning
-1. Open the Availability dialog
-1. Make sure some days are unavailable for the film fan we are planning for.
-1. Open the Planner dialog
-1. Create a planning if not existing
-1. Check if the availability is respected
-1. Open the [Not Planned Films Analyzer](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer)
-1. Outline a Film
-1. Outline all screenings to that film - only attended should be displayed
-1. Go to one of the displayed screenings
-1. From the Screening Info dialog, go to another screening
-1. Close the Screening Info dialog
-
 ### Film Rating Dialog
-
 #### General
 1. Open the Film Ratings dialog
 1. Sort by a rating (or by anything else than Name)
