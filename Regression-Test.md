@@ -43,6 +43,7 @@ As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smok
 1. Open the [Not Planned Films Analyzer](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer)
 1. Outline a Film
 1. Outline all screenings to that film - only attended should be displayed
+1. Outline films to see if a screening could not be planned because `Me` is not available (see [screening label colors](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status))
 1. Go to one of the displayed screenings
 1. From the Screening Info dialog, go to another screening
 1. Close the Screening Info dialog
