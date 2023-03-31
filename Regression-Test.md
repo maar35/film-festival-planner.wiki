@@ -35,7 +35,7 @@ As in the [smoke test](https://github.com/maar35/film-festival-planner/wiki/Smok
 1. Screenings in the [day view](https://github.com/maar35/film-festival-planner/wiki/Main-View)
 
 ## Planning
-1. Open the Availability dialog
+1. Open the [Availability dialog](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability)
 1. Make sure some days are unavailable for the film fan we are planning for.
 1. Open the Planner dialog
 1. Create a planning if not existing
