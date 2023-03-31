@@ -4,7 +4,7 @@ The plan is to start transferring items from this page to the [Regression Test](
 
 ## Procedure
 Check if the following actions work as expected.
-Use controls, keyboard equivalents and menu items randomly.
+Use controls, keyboard equivalents and [menu](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#menus-that-access-festival-planner-features) items randomly.
 
 ### Day Schemes
 #### General
