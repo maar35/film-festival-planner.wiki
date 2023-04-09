@@ -7,11 +7,11 @@ These are the availability statuses and the colors.
 
 Screening status | background color | foreground color
 -----------------|------------------|-----------------
-Free             | black            | white
-Unavailable      | off-black        | orange
-Attending        | red              | white
-AttendedByFriend | blue             | white
-AttendingFilm    | yellow           | black
-TimeOverlap      | grey             | black
-NoTravelTime     | dark grey        | black
-NeedingTickets   | black            | white
+Free             | black $\colorbox{#000000}{ }$ | white
+Unavailable      | off-black $\colorbox{#262626}{ }$ | orange
+Attending        | red $\colorbox{#B00026}{ }$ | white
+AttendedByFriend | blue $\colorbox{#0026B0}{ }$ | white
+AttendingFilm    | yellow $\colorbox{yellow}{ }$ | black
+TimeOverlap      | grey $\colorbox{#DBDBDB}{ }$ | black
+NoTravelTime     | dark grey $\colorbox{#B0B0B0}{ }$ | black
+NeedingTickets   | purple $\colorbox{#B000B0}{ }$ | white
