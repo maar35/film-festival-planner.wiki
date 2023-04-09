@@ -32,10 +32,10 @@ Ticket problems concern the need for, or superfluousness of, tickets for screeni
 The ticket status values are:
 | Ticket Status | `Me` attends | Tickets bought | Frame color |
 |:--------------|:------------:|:--------------:|:------------|
-| `NoTicketsNeeded` | 𐄂 | 𐄂 |        |
+| `NoTicketsNeeded` | 𐄂 | 𐄂 | [![](https://img.shields.io/badge/black-black?style=for-the-badge)]() |
 | `MustBuyTickets`  | ✓ | 𐄂 | $\color{#A100A1}{Purple}$ |
 | `MustSellTickets` | 𐄂 | ✓ | $\color{#26FFA1}{Aqua}$   | 
-| `TicketsArranged` | ✓ | ✓ |        |
+| `TicketsArranged` | ✓ | ✓ |                           |
 
 Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
 
