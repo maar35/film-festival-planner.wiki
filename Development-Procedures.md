@@ -16,6 +16,14 @@ No instructions how to use functionalities should be documented.
 The user interface should be intuitive enough to work without instructions.
 Functionality can be discovered by browsing through the menu structure, because every functionality should have both a direct visual trigger and a keyboard equivalent which is linked to a menu item.
 
+### Documentation style
+Work in progress.
+
+- Each line of a list (ordered and unordered) should and with a period (`.`).
+
+In user stories:
+- Checkbox labels should *not* end in periods.
+
 ## Test Procedure
 Testing in this project used to mean that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
 
@@ -33,7 +41,7 @@ In subsequent phases (go back on failure of a step):
 1. Developer uses `bash` script `push_to_test` to clone the working branch to the `test` branch.
 1. Developer uses `git pull` to get the code to be tested on the other machine.
 1. Developer tests his work on the other machine.
-1. Developer creates a pull request in Github
+1. Developer creates a pull request in Github.
 1. Developer links the pull request to the issue.
 1. Developer reviews the changes.
 1. Developer follows-up requested modifications.
