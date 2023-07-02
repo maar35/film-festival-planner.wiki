@@ -13,7 +13,7 @@ This means that every issue labeled `enhancement` or `kaizen` must have a checkb
 The documentation is functional (for the time being).
 
 No instructions how to use functionalities should be documented.
-The user interface should be intuitive enough to work with without instructions.
+The user interface should be intuitive enough to work without instructions.
 Functionality can be discovered by browsing through the menu structure, because every functionality should have both a direct visual trigger and a keyboard equivalent which is linked to a menu item.
 
 ## Test Procedure
