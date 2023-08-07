@@ -22,7 +22,7 @@ An admin user can also dump the ratings for use in the C# version.
 Keeps the festival sections and their subsections.
 
 ### Theaters
-Keeps theaters and their screens.
+Includes theaters, cities where the theaters are, and theater screens.
 
 Allows to maintain the following properties (so far)
 - Theater abbreviation
