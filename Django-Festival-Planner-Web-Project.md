@@ -24,9 +24,10 @@ Keeps the festival sections and their subsections.
 ### Theaters
 Includes theaters, cities where the theaters are, and theater screens.
 
-Allows to maintain the following properties (so far)
+Allows to maintain the following properties
 - Theater abbreviation
 - Theater priority for planning
+- Screen abbreviations
 
 ### Loader
 Responsable for allowing an admin user to
