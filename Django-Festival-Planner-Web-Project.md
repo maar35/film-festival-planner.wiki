@@ -15,7 +15,7 @@ Responsible for access of users to the Film Rating apps.
 Allows users to switch to their festival of choice.
 
 ### Film list
-Allows users to rate the films in the current festival.
+Allows users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) in the current festival.
 An admin user can also dump the ratings for use in the C# version.
 
 ### Sections
