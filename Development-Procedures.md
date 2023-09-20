@@ -7,6 +7,13 @@ This means that the `epic` label will be decommissioned.
 - Each user story should conditionally have checkboxes `Add tests` and `Update documentation`, see [the documentation procedure](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures#documentation-procedure) and [the test procedure](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures#test-procedure).
 - Bug user stories should have a header `Reproduction instructions` and only one requirement: `Fix the bug`.
 - If a bug user story has the label `workaround available`, the workaround should be described in the user story.
+- For user stories that implement parsing of a new festival edition the following requirements should be considered:
+  -  Read films
+  - Read screenings
+  -  Read On Demand screenings
+  - Read Q&A property of screenings
+  - Read combination programs and screened films
+  - Read dictionary with film properties
 
 ## Documentation Procedure
 The documentation should be updated at least every time a new feature is added.
