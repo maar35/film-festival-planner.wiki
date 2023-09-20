@@ -8,9 +8,11 @@ This means that the `epic` label will be decommissioned.
 - Bug user stories should have a header `Reproduction instructions` and only one requirement: `Fix the bug`.
 - If a bug user story has the label `workaround available`, the workaround should be described in the user story.
 - For user stories that implement parsing of a new festival edition the following requirements should be considered:
-  -  Read films
+  - Read films
+  - Read screens
+  - Derive theaters from screens
   - Read screenings
-  -  Read On Demand screenings
+  - Read On Demand screenings
   - Read Q&A property of screenings
   - Read combination programs and screened films
   - Read dictionary with film properties
