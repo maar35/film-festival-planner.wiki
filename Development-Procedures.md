@@ -1,7 +1,7 @@
 In the end, here will be descriptions of documentation, test, review and deploy procedures.
 
 ## Planning Procedure
-- Epic stories should be implemented using Milestones.
+- Epic stories should be implemented using [Milestones](https://github.com/maar35/film-festival-planner/milestones).
 This means that the `epic` label will be decommissioned.
 - Each user story that has none of labels `bug`, `technical debt` and `kaizen` should have a milestone.
 - Each user story should conditionally have checkboxes `Add tests` and `Update documentation`, see [the documentation procedure](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures#documentation-procedure) and [the test procedure](https://github.com/maar35/film-festival-planner/wiki/Development-Procedures#test-procedure).
