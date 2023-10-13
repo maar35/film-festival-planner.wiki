@@ -1,10 +1,28 @@
 # Data files delivered by Loader
-These files are in a format that is understood by the Planner.
-The responsibility to write these files in concentrated in module `planner_interface.py`.
-- Films list
-- [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) XML
-- Sections list
-- [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list
-- Theaters list
-- Screens list
-- Screenings list
+The files in the table below are in a format that is understood by the Planner (C# or Django, see [migration]).
+
+## Writing responsibility
+The responsibility to write these files can be:
+- Loader (in module `planner_interface.py` exclusively)
+- Django app `loader` (`theater data dumper` form)
+
+## Reading responsibility
+The responsibility to read and process the data can be:
+- C# planner project
+- Django app `loader` (e.g. `theater data loader` form)
+
+## Data transfer summary
+| File              | Directory    | Write | Read |
+|-------------------|--------------|-----------------------|----|
+| Films list        | Per festival | Loader                | C# |
+| Ratings list      | Per festival | `rating dumper`       | C# |
+| [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) XML               | Per festival | Loader | C# |
+| Sections list     | Per festival | Loader                | C# |
+| [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list | Per festival | Loader | C# |
+| Cities list       | Common       | `theater data dumper` | C# |
+| Theaters list     | Common       | `theater data dumper` | C# |
+| Screens list      | Common       | `theater data dumper` | C# |
+| Screenings list   | Common       | Loader                | C# |
+| New cities list   | Common       | Loader                | `theater data loader` |
+| New theaters list | Common       | Loader                | `theater data loader` |
+| New screens list  | Common       | Loader                | `theater data loader` |
