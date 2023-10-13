@@ -1,5 +1,5 @@
-# Data files delivered by Loader
-The files in the table below are in a format that is understood by the Planner (C# or Django, see [migration]).
+# Exchange of data files
+The files in the table below are in a format that is understood by the Planner (C# or Django, see [migration](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project)).
 
 ## Writing responsibility
 The responsibility to write these files can be:
