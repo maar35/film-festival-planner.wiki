@@ -9,6 +9,7 @@ This means that the `epic` [label](https://github.com/maar35/film-festival-plann
 - If a bug user story has the label `workaround available`, the workaround should be described in the user story.
 - For user stories that implement parsing of a new festival edition the following requirements should be considered:
   - Read films
+  - Read section data
   - Read screens
   - Derive theaters from screens
   - Read screenings
