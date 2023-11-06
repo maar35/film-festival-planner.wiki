@@ -9,7 +9,7 @@
 
 | Festival | Last supported edition | Parse techniques    | Uses parse tools |
 |----------|:----------------------:|---------------------|:----------------:|
-| IDFA     | 2022                   | `Enum`              | $\color{#00CC00}{yes}$ |
+| IDFA     | 2023                   | `Enum`              | $\color{#00CC00}{yes}$ |
 | IFFR     | 2023                   | `regex`, `Enum`     | $\color{#00CC00}{yes}$ |
 | Imagine  | 2023                   | `Enum`              | $\color{#00CC00}{yes}$  |
 | MTMF     | 2023                   | `Enum`              | $\color{#00CC00}{yes}$ |
