@@ -17,6 +17,7 @@ The responsibility to read and process the data can be:
 | Films list        | Per festival | Loader                | C# |
 | Ratings list      | Per festival | `rating dumper`       | C# |
 | [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) XML               | Per festival | Loader | C# |
+| Film Info [YML](https://github.com/maar35/film-festival-planner/wiki/Data-Delivered-by-Loader/yml-status)    | Per festival | Loader                | `film rating view`    |
 | Sections list     | Per festival | Loader                | C# |
 | [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list | Per festival | Loader | C# |
 | Cities list       | Common       | `theater data dumper` | C# |
@@ -26,3 +27,12 @@ The responsibility to read and process the data can be:
 | New cities list   | Common       | Loader                | `theater data loader` |
 | New theaters list | Common       | Loader                | `theater data loader` |
 | New screens list  | Common       | Loader                | `theater data loader` |
+
+
+### YML status
+We're moving from XML toward YML.
+This has to do with the better readability of YML, but also with ease of use in Python/Django.
+
+At this time, only the description from the [film info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) is passed to Django, in `csv` format (sorry, the extension is `.yml`).
+
+Work in progres!
