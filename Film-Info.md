@@ -6,7 +6,7 @@ Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-
 - From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 
 ## Film properties and film info
-- Class `Film` has [properties](), that are mandatory part of all film objects
+- Class `Film` has [properties](https://github.com/maar35/film-festival-planner/wiki/Film#film-properties), that are mandatory part of all film objects
 - `FilmInfo` is information on a film that often needs more elaborate parsing
 
 So at first `Film` objects are parsed and used (e.g. to [rate films by fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)), and  `FilmInfo` will in most cases be constructed later on.
