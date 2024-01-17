@@ -11,12 +11,18 @@ Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-
 
 So at first `Film` objects are parsed and used (e.g. to [rate films by fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)), and  `FilmInfo` will in most cases be constructed later on.
 
-## Film Info elements
+## Film Info dialog elements
 `FilmInfo` contains the following elements.
+- [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info/subsection)
 - [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
 - [Article](https://github.com/maar35/film-festival-planner/wiki/Film-Info/article)
 - [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
 - [Combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs) in which the film is screened
+
+### Subsection
+The subsection of the film is displayed in a label on the top right of the pane.
+The label text color indicates the section to which the subsection belongs and corresponds with the colors that the festival uses.
+A tooltip displays the subsection name, description and the section it belongs to.
 
 ### Short Description
 The short description is generally read by the `AZ Parser`.
