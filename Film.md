@@ -15,5 +15,5 @@ Except [film info], films have these properties:
 ## Medium Category
 The medium category of a film is on of:
 - Film (feature or short)
-- Combination program
+- [Combination program](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs)
 - Event
