@@ -1,0 +1,19 @@
+# Film properties
+
+Except [film info], films have these properties:
+- Festival
+- Film ID (per festival)
+- Duration
+- Title
+- Title language (so articles can be identified for sorting)
+- Sorted title (can sometimes be found on festival websites for specific sort orders)
+- Sequence number (to be able to sort in any way)
+- [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
+- [Medium category](https://github.com/maar35/film-festival-planner/wiki/medium-category)
+- URL to the film's festival page
+
+## Medium Category
+The medium category of a film is on of:
+- Film (feature or short)
+- Combination program
+- Event
