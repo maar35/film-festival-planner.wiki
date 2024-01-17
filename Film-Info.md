@@ -5,11 +5,17 @@ Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-
 - From the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities)
 - From the [Film Ratings dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 
+## Film properties and film info
+- Class `Film` has [properties](), that are mandatory part of all film objects
+- `FilmInfo` is information on a film that often needs more elaborate parsing
+
+So at first `Film` objects are parsed and used (e.g. to [rate films by fans](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)), and  `FilmInfo` will in most cases be constructed later on.
+
 ## Film Info elements
-Film Info contains the following elements.
+`FilmInfo` contains the following elements.
 - [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
 - [Short description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
-- More elaborate article
+- [Article](https://github.com/maar35/film-festival-planner/wiki/Film-Info/article)
 - [Screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) if the film is a combination program
 - [Combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs) in which the film is screened
 
@@ -19,9 +25,15 @@ The label text color indicates the section to which the subsection belongs and c
 A tooltip displays the subsection name, description and the section it belongs to.
 
 ### Short Description
-The short description is read by the `AZ Parser`.
+The short description is generally read by the `AZ Parser`.
 The AZ pages of the festival display short, attributed descriptions of the films.
 In the film info description, the attributes are translated into a bold font.
+
+### Article
+The article is a more elaborate description.
+
+Depending on the website, it can be extended with a table (or better dictionary) of film meta data.
+Meta data is planned to be a separate element of `FilmInfo`.
 
 ### Screened Films
 Screened Films are linked to a "regular" film, but contain more specific information:
