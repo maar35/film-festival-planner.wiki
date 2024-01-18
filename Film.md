@@ -1,6 +1,6 @@
 # Film properties
 
-Except [film info], films have these properties:
+Except [film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#functionality-concerning-film-info), films have the following properties.
 - Festival
 - Film ID (per festival)
 - Duration
