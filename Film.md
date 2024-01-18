@@ -13,7 +13,7 @@ Except [film info], films have these properties:
 - URL to the film's festival page
 
 ## Medium Category
-The medium category of a film is on of:
+The medium category of a film is one of:
 - Film (feature or short)
 - [Combination program](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs)
 - Event
