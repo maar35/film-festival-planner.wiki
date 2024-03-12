@@ -33,8 +33,8 @@ The ticket status values are:
 | Ticket Status | `Me` attends | Tickets bought | Frame color |
 |:--------------|:------------:|:--------------:|:------------|
 | `NoTicketsNeeded` | 𐄂 | 𐄂 |                           |
-| `MustBuyTickets`  | ✓ | 𐄂 | $\color{#A100A1}{Purple}$ |
-| `MustSellTickets` | 𐄂 | ✓ | $\color{#26FFA1}{Aqua}$   | 
+| `MustBuyTickets`  | ✓ | 𐄂 |$\color{rgb(176, 0, 176)} {\textsf{Purple}}$ |
+| `MustSellTickets` | 𐄂 | ✓ |$\color{rgb(38, 255, 176)} {\textsf{Aqua}}$  | 
 | `TicketsArranged` | ✓ | ✓ |                           |
 
 Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
