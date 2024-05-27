@@ -4,7 +4,7 @@ The lists contains among others duration, ratings and a short description of eac
 The list can be filtered by subsection (if the current festival supports them).
 
 The functionality of this dialog is being moved to a Django version.
-At the moment of this writing, the user can only enter ratings in the [Django version](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/allow-rating-management).
+At the moment of this writing, the user can only enter ratings in the [Django version](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management).
 
 ## Responsibilities
 #### Responsibilities independent of version
