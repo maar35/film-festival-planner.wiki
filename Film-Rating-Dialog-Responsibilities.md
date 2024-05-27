@@ -27,8 +27,8 @@ Of the general responsibilities above, the following are included in the Django 
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
-- Filtering is in process, shorts can be hidden, but also [new filters]() are implemented.
-- [Support finding titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
+- Filtering is in process, some [new filters](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#django-situation) are implemented.
+- [Support finding titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#django-situation)
 
 #### Responsibilities only in Django
 New responsibilities, only included in the Django version:
@@ -63,17 +63,31 @@ Provide a link to the selected film's website
 Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info#film-info-elements) that is stored by the loader.  This done by activating the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 
 ### Allow sorting and filtering
+#### C# situation
 - All columns can be sorted except Description
 - Films without screenings can be filtered out
 - Films with the same subsection can be selected by clicking on the subsection label.
   When filtering is on, clicking the subsection label will make all films visible again.
 
+#### Django situation
+Some new filters are implemented:
+- Shorts can be hidden
+- For each fan, films can be hidden that this fan has already rated
+
 ### Support finding by typing
+#### C# situation
 Type match is supported by two methods:
 - The entire film title is matched by typing a few keys
 - Words in the film titles are matched by typing a fes keys
 
 A checkbox allows switching between the two methods.
+
+#### Django situation
+Currently realized:
+- A text form allows to enter a search string
+- All titles containing the search string are displayed as links in the log section
+- Found titles are sorted by position of the search text (titles starting with the search text are displayed first), then by sort title 
+In order to realize type matching, someone in the team should learn (e.g.`) JavaScript.
 
 ### Provide tooltips on controls that may need explanation
 For the time being, only the *Visit Website* button has it, plus the *Subsection Labels*
