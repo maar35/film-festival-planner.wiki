@@ -4,7 +4,7 @@ The lists contains among others duration, ratings and a short description of eac
 The list can be filtered by subsection (if the current festival supports them).
 
 The functionality of this dialog is being moved to a Django version.
-At the moment of this writing, the user can then enter ratings for his- or herself in the [Django version](https://github.com/maar35/film-festival-planner/wiki/Film-Ratings-Web-App).
+At the moment of this writing, the user can only enter ratings in the [Django version](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/_edit#allow-rating-management).
 
 ## Responsibilities
 #### Responsibilities independent of version
@@ -47,9 +47,10 @@ New responsibilities, only included in the Django version:
 Films are displayed with title, duration, number of screenings, subsection, ratings and description.
 
 ### Allow rating management
-  - Allows entering and changing ratings of all registered film fans
-  - Ratings are checked to be correct when ending editing
-  - In the Django version, ratings are picked in a dropdown widget and saved immediately
+- C# allowed entering and changing ratings of all registered film fans
+- Ratings were checked to be correct when ending editing
+- In the Django version, ratings are picked in a dropdown widget and saved immediately
+- Ratings can de dumped, as to be read by the C# app
 
 ### Save ratings
 When a rating is changed, the title of the `Done` button changes to `Save`.
