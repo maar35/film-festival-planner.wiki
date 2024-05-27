@@ -21,12 +21,14 @@ The Film Rating Dialog responsibilities are:
 - [Combine titles that refer to the same film](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film)
 - Undo combining of titles
 
-#### Responsibilities moved to Django
+#### Responsibilities included in Django
 Of the general responsibilities above, the following are included in the Django version.
 - [Display all films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#display-all-films)
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
+- Filtering is in process, shorts can be hidden, but also [new filters]() are implemented.
+- [Support finding titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#support-finding-by-typing)
 
 #### Responsibilities only in Django
 New responsibilities, only included in the Django version:
