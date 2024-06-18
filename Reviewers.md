@@ -5,7 +5,7 @@ The Reviewers page lists reviewers of films from all festivals (at the moment th
 Per reviewer (listed vertically) the following statistics are displayed.
 - `#Films` reviewed by this reviewer.
 - `#Judged`, number of reviewed films that were judged by one or more film fans.
-- `Discrepancy avg`, average [judgement discrepancy](https://github.com/maar35/film-festival-planner/wiki#discrepancy) for all fans.
+- `Discrepancy avg`, average [judgement discrepancy](https://github.com/maar35/film-festival-planner/wiki/Reviewers#discrepancy) for all fans.
 - Per film fan:
   - `Fan #judged`.
   - `Fan discrepancy avg`.
