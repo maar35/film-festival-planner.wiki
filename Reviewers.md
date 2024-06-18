@@ -13,7 +13,7 @@ Per reviewer (listed vertically) the following statistics are displayed.
 
 ## View states
 The reviewers page (or view) has two states, toggle through link in the `#Judged` column.
-- Hiding reviewers who have no films [judged] by our film fans, sorted by average difference between [ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) and [votes](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#votes).
+- Hiding reviewers who have no films [judged](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) by our film fans, sorted by average difference between [ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) and [votes](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#votes).
 - Displaying all reviewers, sorted by reviewer.
 
 ## Details dropdown
