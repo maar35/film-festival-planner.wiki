@@ -26,7 +26,7 @@ Judgement after film attendance is named `voting`.
 Allows users to vote on films after attendance.
 
 ### Reviewers
-Displays a list of reviewers with the difference between votes and ratings per film fan.
+Displays a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan.
 
 ### Sections
 Keeps the festival sections and their subsections.
