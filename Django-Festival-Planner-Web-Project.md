@@ -28,14 +28,6 @@ Allows users to vote on films after attendance.
 ### Reviewers
 Displays a list of reviewers with the difference between votes and ratings per film fan.
 
-The view has two states:
-- Hiding reviewers who have no films judged by our film fans, sorted by average difference between [ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) and [votes](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#votes).
-- Displaying all reviewers, sorted by reviewer
-
-Furthermore, hovering over the name of a reviewer who has reviewed films that were judged by film fan pops up a detail list.
-
-The detail list displays rating, vote and discrepancy per film fan per reviewed film.
-
 ### Sections
 Keeps the festival sections and their subsections.
 
