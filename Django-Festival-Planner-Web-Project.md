@@ -19,7 +19,7 @@ Allows users to [rate the films](https://github.com/maar35/film-festival-planner
 An admin user can also dump the ratings for use in the C# version.
 
 ### Votes
-Allows users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#terminology) after attendance.
+Allows users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) after attendance.
 
 ### Reviewers
 Displays a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan.
