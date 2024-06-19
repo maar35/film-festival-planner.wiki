@@ -14,13 +14,9 @@ Responsible for access of users to the Film Rating apps.
 ### Festivals
 Allows users to switch to their festival of choice.
 
-### Film list
+### Film ratings
 Allows users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) in the current festival.
 An admin user can also dump the ratings for use in the C# version.
-
-#### Judgement
-Judgements before film attendance is named `rating` in this app,
-Judgement after film attendance is named `voting`.
 
 ### Votes
 Allows users to vote on films after attendance.
