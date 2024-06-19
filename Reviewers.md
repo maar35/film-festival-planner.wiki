@@ -19,7 +19,7 @@ Also other means are planned to find reasons for **discrepancies**, such as text
 In short, the app uses these terms as displayed below.
 
 |Term         |Description|
-|-----------|-----------|
+|-------------|-----------|
 | Rating      | A pre-attendance judgement of a film, allowing the app to plan a festival |
 | Vote        | A post-attendance judgement of a film, meant to see what went wrong when the rating and the vote for the same film differs a lot |
 | Judgement   | General term to catch both ratings and votes |
@@ -42,7 +42,7 @@ The reviewers page (or view) has two states, toggled through a link in the **#Ju
 - Displaying all reviewers, sorted by reviewer.
 
 ## Details dropdown
-Furthermore, hovering over the name of a reviewer, who has reviewed films that were judged by a fan, causes a details dropdown.
+Furthermore, hovering over the name of a reviewer with judged films displays a details dropdown.
 
 The details dropdown displays rating, vote and discrepancy per film fan per reviewed film.
 
