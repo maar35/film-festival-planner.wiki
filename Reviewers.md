@@ -1,13 +1,14 @@
 # Reviewers Page
 The Reviewers page lists reviewers of films from all festivals (at the moment that's IFFR 2024 only).
 
+**Reviewers** play an important role in a film fan's estimate of pre-attendance **ratings**.
+To quantify that role, we introduced post-attendance counterparts, **votes**.
+
 ## Terminology
 ### Introduction
-Pre-attendance **ratings** now have post-attendance counterparts, **votes**.
+At first, film fans would give **ratings** when preparing for a film festival as to allow the app to plan screenings automatically.
 
-At first, film fans would give **ratings** before attending films as to allow the app to plan screenings automatically.
-
-After attendance, festivals often ask you to **vote** for the film you have just seen, mostly for audience awards.
+After attendance, festivals often ask you to **vote** for the film you have just seen, mostly as a base for audience awards.
 
 By now, in order to get an idea why pre-attendance **ratings** can differ significantly from such **votes**, the concepts of **vote** and **discrepancy** are introduced in the app.
 
@@ -22,7 +23,7 @@ In short, the app uses these terms as displayed below.
 | Rating      | A pre-attendance judgement of a film, allowing the app to plan a festival |
 | Vote        | A post-attendance judgement of a film, meant to see what went wrong when the rating and the vote for the same film differs a lot |
 | Judgement   | General term to catch both ratings and votes |
-| Discrepancy | The difference between pre- and post-attendance judgements is called **discrepancy** in the app. A negative discrepancy means that a film was judged higher after attendance than before. So `discrepancy = rating - vote` |
+| Discrepancy | In the app, the difference between pre- and post-attendance judgements is called **discrepancy**. A negative discrepancy means that a film was judged higher after attendance than before. So `discrepancy = rating - vote` |
 | Reviewer    | Reviews festival films |
 
 ## Layout
