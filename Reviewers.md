@@ -18,8 +18,8 @@ Also other means are planned to find reasons for **discrepancies**, such as text
 ### Summary
 In short, the app uses these terms as displayed below.
 
-|Term         |Description|
-|-------------|-----------|
+| Term        | Description |
+|-------------|-------------|
 | Rating      | A pre-attendance judgement of a film, allowing the app to plan a festival |
 | Vote        | A post-attendance judgement of a film, meant to see what went wrong when the rating and the vote for the same film differs a lot |
 | Judgement   | General term to catch both ratings and votes |
@@ -30,7 +30,7 @@ In short, the app uses these terms as displayed below.
 Per reviewer (listed vertically) the following statistics are displayed.
 - **#Films** reviewed by this reviewer.
 - **#Judged**, number of reviewed films that were judged by one or more film fans.
-- **Discrepancy avg**, average [judgement discrepancy](https://github.com/maar35/film-festival-planner/wiki/Reviewers#discrepancy) for all fans.
+- **Discrepancy avg**, average judgement discrepancy for all fans.
 - Per film fan:
   - **_Fan_ #judged**.
   - **_Fan_ discrepancy avg**.
@@ -38,12 +38,12 @@ Per reviewer (listed vertically) the following statistics are displayed.
 
 ## View states
 The reviewers page (or view) has two states, toggled through a link in the **#Judged** column.
-- Hiding reviewers who have no films [judged](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) by our film fans, sorted by average difference between [ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#judgement) and [votes](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project/#votes).
+- Hiding reviewers who have no films judged by our film fans, sorted by average difference between ratings and votes.
 - Displaying all reviewers, sorted by reviewer.
 
 ## Details dropdown
-Furthermore, hovering over the name of a reviewer with judged films displays a details dropdown.
+Furthermore, hovering over the name of a reviewer with judged films displays the reviewer's details dropdown.
 
-The details dropdown displays rating, vote and discrepancy per film fan per reviewed film.
+The details dropdown displays **rating**, **vote** and **discrepancy**, per **fan** per **reviewed film**.
 
 
