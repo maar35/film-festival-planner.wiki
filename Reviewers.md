@@ -6,7 +6,7 @@ To quantify that role, we introduced post-attendance counterparts, **votes**.
 
 ## Terminology
 ### Introduction
-At first, film fans would give **ratings** when preparing for a film festival as to allow the app to plan screenings automatically.
+At first, film fans would [give ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#film-ratings) when preparing for a film festival as to allow the app to plan screenings automatically.
 
 After attendance, festivals often ask you to **vote** for the film you have just seen, mostly as a base for audience awards.
 
