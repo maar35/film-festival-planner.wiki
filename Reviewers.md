@@ -8,7 +8,7 @@ To quantify that role, we introduced post-attendance counterparts, **votes**.
 ### Introduction
 At first, film fans would [give ratings](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#film-ratings) when preparing for a film festival as to allow the app to plan screenings automatically.
 
-After attendance, festivals often ask you to **vote** for the film you have just seen, mostly as a base for audience awards.
+After attendance, festivals often ask you to [vote](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#votes) for the film you have just seen, mostly as a base for audience awards.
 
 By now, in order to get an idea why pre-attendance **ratings** can differ significantly from such **votes**, the concepts of **vote** and **discrepancy** are introduced in the app.
 
