@@ -20,11 +20,11 @@ In short, the app uses these terms as displayed below.
 
 | Term        | Description |
 |-------------|-------------|
+| Reviewer    | Reviews festival films |
 | Rating      | A pre-attendance judgement of a film, allowing the app to plan a festival |
 | Vote        | A post-attendance judgement of a film, meant to see what went wrong when the rating and the vote for the same film differs a lot |
 | Judgement   | General term to catch both ratings and votes |
 | Discrepancy | In the app, the difference between pre- and post-attendance judgements is called **discrepancy**. A negative discrepancy means that a film was judged higher after attendance than before. So `discrepancy = rating - vote` |
-| Reviewer    | Reviews festival films |
 
 ## Layout
 Per reviewer (listed vertically) the following statistics are displayed.
