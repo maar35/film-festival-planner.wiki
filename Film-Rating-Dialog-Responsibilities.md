@@ -27,7 +27,7 @@ Of the general responsibilities above, the following are included in the Django 
 - [Allow rating management](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management)
 - [Save ratings](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#save-ratings)
 - [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
-- Filtering is in process, some [new filters](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/django-situation) are implemented.
+- Filtering is complete, [these filters](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/django-situation) are implemented.
 - [Support finding titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/django-situation)
 
 #### Responsibilities only in Django
@@ -71,9 +71,11 @@ Display all [Film Info](https://github.com/maar35/film-festival-planner/wiki/Fil
   When filtering is on, clicking the subsection label will make all films visible again.
 
 #### Django situation
-Some new filters are implemented:
+These filters are implemented:
 - Shorts can be hidden
 - For each fan, films can be hidden that this fan has already rated
+- All films of a subsection can be selected by clicking the Subsection link in the Subsection dropdown.
+- All films of a section can be selected by clicking the Section link in the Subsection dropdown.
 
 ### Support finding by typing
 #### C# situation
