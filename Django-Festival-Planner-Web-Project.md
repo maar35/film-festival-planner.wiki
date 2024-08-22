@@ -1,8 +1,12 @@
 # Django Festival Planner Project
-The [planner project](https://github.com/maar35/film-festival-planner/wiki/Documentation#planner) includes an interface to allow users to rate films.
-It was initially a table view written in C# but is now being migrated to Django.
+This page describes the responsibility of the apps in the Django project.
 
-This page describes the Film Ratings project in Django.
+## Migration
+The old C# version is being replaced by the Django project described below.
+
+The C# views below are being implemented in Django right now.
+- The [Film Rating View](https://github.com/maar35/film-festival-planner/wiki/Documentation#planner) which includes an interface to allow users to rate films.
+- The [Screening Day Schema FILL!]() where the screenings of a festival day are visualized.
 
 ## Responsibilities of the apps within the Festival Planner project
 ### Admin
@@ -14,15 +18,19 @@ Responsible for access of users to the Film Rating apps.
 ### Festivals
 Allows users to switch to their festival of choice.
 
-### Film ratings
-Allows users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) in the current festival.
-An admin user can also dump the ratings for use in the C# version.
+### Films
+This app includes film details, allows fans to judge films [before](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) and [after](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) attendance.
 
-### Votes
-Allows users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) after attendance.
+All responsibilities:
+- Film details view
+- Allow users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) before attendance and plan a festival program
+- Allow users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) after attendance
+- Display a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan
+- An admin user can dump the ratings for use in the C# version
+- An admin user can switch to another fan as to represent that fan while judging films
 
-### Reviewers
-Displays a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan.
+### Screenings
+Display a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
 
 ### Sections
 Keeps the festival sections and their subsections.
@@ -30,7 +38,7 @@ Keeps the festival sections and their subsections.
 ### Theaters
 Includes theaters, cities where the theaters are, and theater screens.
 
-Allows to maintain the following properties
+Allows to maintain the following properties:
 - Theater abbreviation
 - Theater priority for planning
 - Screen abbreviations
@@ -40,6 +48,7 @@ Responsable for allowing an admin user to
 - Load films and ratings
 - Load festival sections and subsections
 - Load theaters, cities and screens
+- Load screenings
 
 ### Exercises
 Where it all began. Only still there to steal code from.
