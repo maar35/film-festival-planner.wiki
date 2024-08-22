@@ -6,7 +6,7 @@ The old C# version is being replaced by the Django project described below.
 
 The C# views below are being implemented in Django right now.
 - The [Film Rating View](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) which includes an interface to allow users to rate films.
-- The [Screening Day Schema FILL!]() where the screenings of a festival day are visualized.
+- The [Screening Day Schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-screenings-view) where the screenings of a festival day are visualized.
 
 ## Responsibilities of the apps within the Festival Planner project
 ### Admin
