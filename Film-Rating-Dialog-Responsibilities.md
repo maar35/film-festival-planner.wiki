@@ -3,6 +3,7 @@ The Film Rating Dialog presents the user the complete list of films screened in 
 The lists contains among others duration, ratings and a short description of each film.
 The list can be filtered by subsection (if the current festival supports them).
 
+### Migration
 The functionality of this dialog is being moved to a Django version.
 At the moment of this writing, the user can only enter ratings in the [Django version](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management).
 
