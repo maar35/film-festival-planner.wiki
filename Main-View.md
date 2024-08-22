@@ -1,7 +1,14 @@
 # Daily Screenings View
 
+## Transition
+The Daily Screening View is being replaced by te Day Schema view in Django.
+
+See below and [THIS LINK TO BE FILLED]() for more details
+
 ## Daily Schema
 Screenings are arranged in schema's per day, this is the main view.
+
+This is realized in [Django]() too.
 
 ## Screening label
 - Each screening is represented by a label
