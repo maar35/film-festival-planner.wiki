@@ -3,7 +3,7 @@
 ## Transition
 The Daily Screening View is being replaced by te Day Schema view in Django.
 
-See below and [THIS LINK TO BE FILLED]() for more details
+See below and [the migration page](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#django-festival-planner-project) for more details
 
 ## Daily Schema
 Screenings are arranged in schema's per day, this is the main view.
