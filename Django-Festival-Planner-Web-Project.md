@@ -30,7 +30,18 @@ All responsibilities:
 - An admin user can switch to another fan as to represent that fan while judging films
 
 ### Screenings
-Display a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
+The screenings view of C# is being rewritten in Django.
+
+The main view displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
+
+So far we have.
+- Screening daily schema
+  - Screenings visualized
+  - Each screening has a link to its detail view
+  - Supports attendance colors
+  
+- Screening details
+  - Allows screening attendance to be maintained.
 
 ### Sections
 Keeps the festival sections and their subsections.
