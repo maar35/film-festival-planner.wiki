@@ -13,10 +13,11 @@ The Loader is written in Python, with, for some festivals, the help of Bash scri
 The loader can't load all information. Find [here](https://github.com/maar35/film-festival-planner/wiki/Manual-Actions-on-Loader-Files) what needs to be done manually.
 
 ## Planner
-The Planner was entirely written in C#, but is being [migrated to Django](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-moved-to-django), see [the Django Festival Planner project](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project).
+The Planner was entirely written in C#, but is being [migrated to Django FILL](), see [the Django Festival Planner project](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project).
 
 ### Planner Responsibility
-- [Visually display the screenings](https://github.com/maar35/film-festival-planner/wiki/Main-View)
+- Visually display the screenings [now being rewritten in Django FILL]() or [C# version](https://github.com/maar35/film-festival-planner/wiki/Main-View)
+- Maintain screening attendance by fans
 - Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
 - Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
 - Allow to [administrate filmfan availability](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability)
