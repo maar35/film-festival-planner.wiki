@@ -34,13 +34,16 @@ The screenings view of C# is being rewritten in Django.
 
 The main view displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
 
-In the daily screenings schema view now supports:
-- Screenings visualized
+The daily screenings schema view now supports:
+- Visualized screenings
 - Each screening has a link to its detail view
-- Supports [attendance colors](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status)
-  
+- [Attendance colors](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status)
+- Selecting screenings (rudimentarily)
+- Extensive details of the selected screening
+
 The screening details view responsibilities:
- - Allows screening attendance to be maintained.
+- Allow screening attendance to be maintained
+- Display all screenings of the film
 
 ### Sections
 Keeps the festival sections and their subsections.
