@@ -16,16 +16,17 @@ The loader can't load all information. Find [here](https://github.com/maar35/fil
 The Planner was entirely written in C#, but is being [migrated to Django](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#migration).
 
 ### Planner Responsibility
-- Visually display the screenings. [Now being rewritten in Django](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#screenings), find the C# version [here](https://github.com/maar35/film-festival-planner/wiki/Main-View)
-- Maintain screening attendance by fans
-- Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)
-- Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities)
+- Visually display the screenings. [Now being rewritten in Django](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#screenings), find the C# version [here](https://github.com/maar35/film-festival-planner/wiki/Main-View).
+- Maintain screening attendance by fans.
+- Maintain availability of fans.
+- Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities).
+- Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities).
 - Allow to [administrate filmfan availability](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability)
-- [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans
-- Let the user [Analyze](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer) why eligible films were not automatically planned
-- [Alert](https://github.com/maar35/film-festival-planner/wiki/Alerts) the user on problems
-- Protect the user from quitting the app with [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
-- Allow the user to discover functionality by browsing [the menus](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner)
+- [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans.
+- Let the user [Analyze](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer) why eligible films were not automatically planned.
+- [Alert](https://github.com/maar35/film-festival-planner/wiki/Alerts) the user on problems.
+- Protect the user from quitting the app with [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes).
+- Allow the user to discover functionality by browsing [the menus](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner).
 
 ## Common
 Find the responsibilities that cover all related projects [here](https://github.com/maar35/film-festival-planner/wiki/Common-Responsibilities).
