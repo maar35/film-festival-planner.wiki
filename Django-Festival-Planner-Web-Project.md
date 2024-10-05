@@ -16,7 +16,7 @@ Free with Django, this app allows the project administrator to maintain the user
 Responsible for access of users to the Film Rating apps.
 
 ### Availabilities
-Responsible for maintenance of fan availability on festival days.
+Responsible for [maintenance of fan availability](https://github.com/maar35/film-festival-planner/wiki/Availabilities#responsibilities-of-the-availabilities-page) on festival days.
 
 
 ### Festivals
