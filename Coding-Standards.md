@@ -6,8 +6,9 @@ Concerns the Planner Project.
 Generally follow Microsoft's guidelines.
 
 ### Variable names
-1. Variable names must be self explanatory
-1. Only exceptions are `x` and `y` (generally accepted as coordinate names), and `w` for width and `h` for height (agreed upon by the team)
+1. Variable names must be self explanatory.
+1. Only exceptions are `x` and `y` (generally accepted as coordinate names), and `w` for width and `h` for height (agreed upon by the team).
+1. The only other case of using single letter variable names is in comprehensions, e.g. `[f'{v}_{k}' for k, v in town_by_street]`.
 
 ### C# Regions
 Use these regions in this order:
