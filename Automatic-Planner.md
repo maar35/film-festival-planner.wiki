@@ -4,6 +4,11 @@
 - To mark automatically planned screenings, so that they can be made visually recognizable in the [Screenings View](https://github.com/maar35/film-festival-planner/wiki/Main-View) and the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities).
 - Being able to undo the automatic planning.
 
+## Transition status
+The automatic planner was originally written in C# and is being rewritten in Django.
+
+The documentation below is (will be shortly) covering the Django version, what still is implemented only in C# is listed [below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/#still-in-c-code-exclusively)
+
 ## Way of working
 Only films are considered which have rating equal to or higher than `FilmRating.LowestSuperRating`.
 
@@ -37,7 +42,9 @@ A screening is considered if it:
 - Screening is [OnDemand](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings).
 - StartTime (walk through screenings from the last screening on the last Festival day backward).
 
-### OnDemand screenings
+
+### Still in C# code exclusively
+#### OnDemand screenings
 OnDemand screenings are OnLine screenings which can be viewed in a specific time window.
 
 In the app, this means that they can be moved within that window within a day scheme and possibly between day schemes.
