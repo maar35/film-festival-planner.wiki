@@ -10,11 +10,11 @@ The automatic planner was originally written in C# and is being rewritten in Dja
 The documentation below is (will be shortly) covering the Django version, what still is implemented only in C# is listed [below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/#still-in-c-code-exclusively)
 
 ## Way of working
-Only films are considered which have rating equal to or higher than `FilmRating.LowestSuperRating`.
+Only films are considered which have rating equal to or higher than `LowestPlannableRating`, defined in the config.
 
 Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings).
 
-Only films are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings).
+Of those films, only screenings  are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings). TEMP NOTE: Eligible theaters 
 
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
 
@@ -26,10 +26,10 @@ For a combination program you can buy tickets, for the individual screened films
 
 ### Plannable screenings
 A screening is considered if it:
-- Is screened when I am available (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
-- Is not attended by me
-- Screens in an eligible [theater].
-- Has enough travel time to adjacent screenings that are attended by me (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
+- Is screened when the current fan is available (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
+- Is not attended by the current fan
+- Screens in an eligible [theater]
+- Has enough travel time to adjacent screenings that are attended by the current fan (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
 - Is not sold out
 - Is not screened in a physical location when option `VisitPhysical` is off
 
