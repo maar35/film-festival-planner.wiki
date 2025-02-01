@@ -14,7 +14,7 @@ Only films are considered which have rating equal to or higher than `LowestPlann
 
 Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings).
 
-Of those films, only screenings  are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings). TEMP NOTE: Eligible theaters 
+Of those films, only screenings  are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings). **TEMP NOTE**: Eligible theaters 
 
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
 
