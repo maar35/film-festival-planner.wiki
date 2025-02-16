@@ -7,16 +7,14 @@
 ## Transition status
 The automatic planner was originally written in C# and is being rewritten in Django.
 
-The documentation below is (will be shortly) covering the Django version, what still is implemented only in C# is listed [below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/#still-in-c-code-exclusively)
+The documentation below is covering the Django version, what still is implemented only in C# is listed [below](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/#still-in-c-code-exclusively).
 
 ## Way of working
-Only films are considered which have rating equal to or higher than `LowestPlannableRating`, defined in the config.
-
-Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings).
-
-Of those films, only screenings  are considered that are [plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings). **TEMP NOTE**: Eligible theaters 
-
-[Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings) and then set to `Attended by me` if that's still possible.
+- Only films are considered which have rating equal to or higher than `LowestPlannableRating`, defined in the config
+- Only films are considered which [have screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#films-without-screenings)
+- Of those films, only screenings  are considered that [can be planned](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#plannable-screenings)
+- [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are [sorted](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings)
+- Iterating the sorted list, each screening that still can be planned is marked as `Auto Planned` and set to `Attended by me`
 
 ### Films without screenings
 Of course no screenings can be planned for films that have no screenings, but why do such films exist?
@@ -26,24 +24,31 @@ For a combination program you can buy tickets, for the individual screened films
 
 ### Plannable screenings
 A screening is considered if it:
-- Is screened when the current fan is available (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
+- Is screened in a theater with priority `High`. This may be improved in future.
+- Is screened when the current fan is available
 - Is not attended by the current fan
-- Screens in an eligible [theater]
-- Has enough travel time to adjacent screenings that are attended by the current fan (not considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings))
-- Is not sold out
-- Is not screened in a physical location when option `VisitPhysical` is off
+- Has enough travel time to adjacent screenings that are attended by the current fan
 
 ### Sorting order of selected screenings
 [Plannable screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) are considered in this order.
-- Is attended by friend (preferred).
-- Screening has status `Free`, meaning that screening doesn't overlap a screening attended by me (or hasn't enough travel time), screening is not attended by a friend, and film is not attended by me in another screening.
-- Screening has a Q&A (preferred).
-- Number of screenings of the film (prefer less screenings).
-- Screening is [OnDemand](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings).
-- StartTime (walk through screenings from the last screening on the last Festival day backward).
+- Highest rating
+- Is attended by friend (preferred)
+- Second highest rating
+- Screening has a Q&A (preferred)
+- Number of screenings of the film (prefer less screenings)
+- Screening duration (prefer shorter)
+- StartTime (walk through screenings from the last screening on the last Festival day backward)
 
 
 ### Still in C# code exclusively
+#### Plannability criteria that are not in the Djangop version
+- Is not sold out
+- Is not screened in a physical location when option `VisitPhysical` is off
+
+#### Plannability criteria that are **not** considered in [OnDemand screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings)):
+- Screened when the current fan is available
+- Has enough travel time to adjacent screenings that are attended by the current fan
+
 #### OnDemand screenings
 OnDemand screenings are OnLine screenings which can be viewed in a specific time window.
 
@@ -54,4 +59,5 @@ Because they can be moved, the automatic planner has different selection criteri
 When being planned, an OnDemand screening is handled as follows.
 - If it's [Plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) at its time window starttime, attend it there.
 - If not move it to the latest time within its time window.
-- If it's not [Plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) at its latest time slot, try moving it backward in time until it fits or can't be moved.
+- If it's not [Plannable](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#plannable-screenings) at its latest time slot, try moving it backward in time until it fits or can't be moved
+- Screening is [OnDemand](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner/_edit#ondemand-screenings) is part of the [sorting order](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner#order-of-selecting-screenings)
