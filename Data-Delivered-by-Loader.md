@@ -14,16 +14,16 @@ The responsibility to read and process the data can be:
 ## Data transfer summary
 | File              | Directory    | Write | Read |
 |-------------------|--------------|-----------------------|----|
-| Films list        | Per festival | Loader                | C# |
-| Ratings list      | Per festival | `rating dumper`       | C# |
+| Films list        | Per festival | Loader                | Django |
+| Ratings list      | Per festival | `rating dumper`       | Django |
 | [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) XML               | Per festival | Loader | C# |
 | Film Info [YML](https://github.com/maar35/film-festival-planner/wiki/Data-Delivered-by-Loader/yml-status)    | Per festival | Loader                | `film rating view`    |
-| Sections list     | Per festival | Loader                | C# |
-| [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list | Per festival | Loader | C# |
-| Cities list       | Common       | `theater data dumper` | C# |
-| Theaters list     | Common       | `theater data dumper` | C# |
-| Screens list      | Common       | `theater data dumper` | C# |
-| Screenings list   | Common       | Loader                | C# |
+| Sections list     | Per festival | Loader                | Django |
+| [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list | Per festival | Loader | Django |
+| Cities list       | Common       | `theater data dumper` | Django |
+| Theaters list     | Common       | `theater data dumper` | Django |
+| Screens list      | Common       | `theater data dumper` | Django |
+| Screenings list   | Common       | Loader                | Django |
 | New cities list   | Common       | Loader                | `theater data loader` |
 | New theaters list | Common       | Loader                | `theater data loader` |
 | New screens list  | Common       | Loader                | `theater data loader` |
