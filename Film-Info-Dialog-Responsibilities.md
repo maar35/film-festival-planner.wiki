@@ -8,7 +8,7 @@ This will probably lead to this page documenting the Django version, and another
 ## Responsibility
 In the C# version, the sole responsibility of the Film Info Dialog is to display all the [film info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) we have available.
 
-The [Django version TODO](ABC) is named [Film Details View TODO](ABD=C) and has the following specifics:
+The [Django version](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#django-festival-planner-project) is named [Film Details View TODO](ABDC) and has the following specifics:
 - The screenings of the film being detailed are displayed, with links to their place in the [Day Schema TODO](ABC).
 - If the film is screened in one or more combination programs, the screenings of the programs are displayed.
 - If the website has a list of metadata, it will be displayed in the detail view.
