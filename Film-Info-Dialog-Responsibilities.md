@@ -13,6 +13,8 @@ In the C# version, the sole responsibility of the Film Info Dialog is to display
 The [Django version](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#django-festival-planner-project) is named Film Details View and has the same responsibilities as above.
 
 Specifics of the details view:
+- If the film is a combination program, links to the screened films are displayed on top of the page.
+- If the film is screened in one or more combination programs, links to those programs are displayed on top of the page.
 - The screenings of the film being detailed are displayed, with links to their place in the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#screenings).
 - If the film is screened in one or more combination programs, the screenings of the programs are displayed.
 - If the website has a list of metadata, it will be displayed in the detail view.
