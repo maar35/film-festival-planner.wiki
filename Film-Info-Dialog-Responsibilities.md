@@ -1,9 +1,21 @@
 # Responsibilities of the Film Info Dialog
-## Responsibility
-The sole responsibility of the Film Info Dialog is to display all the [Film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) we have available.
-This includes a link to the film's web page.
+## Transition
+The C# version is being replaced by the Django version.
 
-## Appearance
+On this page, we have started to indicate the differences.
+This will probably lead to this page documenting the Django version, and another page listing features that are still unique in the C# version.
+
+## Responsibility
+In the C# version, the sole responsibility of the Film Info Dialog is to display all the [film info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) we have available.
+
+The [Django version TODO](ABC) is named [Film Details View TODO](ABD=C) and has the following specifics:
+- The screenings of the film being detailed are displayed, with links to their place in the [Day Schema TODO](ABC).
+- If the film is screened in one or more combination programs, the screenings of the programs are displayed.
+- If the website has a list of metadata, it will be displayed in the detail view.
+- Not all [film info](https://github.com/maar35/film-festival-planner/wiki/Film-Info) is available yet.
+
+
+## Appearance C#
 The Film Info "dialog" comes in two appearances.
 
 ### Modal dialog
