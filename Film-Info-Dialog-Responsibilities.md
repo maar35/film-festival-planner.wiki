@@ -1,4 +1,4 @@
-# Responsibilities of the Film Info Dialog
+# Responsibilities of the Film Details View
 ## Transition
 The C# version is being replaced by the Django version.
 
