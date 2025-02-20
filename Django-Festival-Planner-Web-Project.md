@@ -26,7 +26,7 @@ Allows users to switch to their festival of choice.
 This app includes film details, allows fans to judge films [before](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) and [after](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) attendance.
 
 All responsibilities:
-- Film details view.
+- [Film details view](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities#django-version).
 - Allow users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) before attendance and plan a festival program.
 - Allow users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) after attendance
 - Display a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan.
