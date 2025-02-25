@@ -1,5 +1,6 @@
 # Reviewers Page
-The Reviewers page lists reviewers of films from all festivals (at the moment that's IFFR 2024 only).
+The Reviewers page lists reviewers of films from the current festival.
+This state can be toggled with all festivals (at the moment that's IFFR only, as from the 2024 edition).
 
 **Reviewers** play an important role in a film fan's estimate of pre-attendance **ratings**.
 To quantify that role, we introduced post-attendance counterparts, **votes**.
@@ -37,9 +38,22 @@ Per reviewer (listed vertically) the following statistics are displayed.
   - **_Fan_ discrepancy min/max**.
 
 ## View states
-The reviewers page (or view) has two states, toggled through a link in the **#Judged** column.
+The reviewers page (or view) has four states, toggled through links just above the table and one in the **#Judged** column header.
+
+In order to better see the [effect of previous reviewer analysis](https://github.com/maar35/film-festival-planner/wiki/Reviewers/#advantage-of-displaying-one-festival), the view is initially filtered to see the current festival's reviewers.
+The link just above table allows to toggle between:
+- Hiding other festivals than the current festival.
+- Displaying reviewers of all festivals.
+
+To have a compact, distraction-free view, initially only viewers are displayed who have reviewed films that were rated and voted.
+The link in the **#Judged** header toggles between these states:
 - Hiding reviewers who have no films judged by our film fans, sorted by average difference between ratings and votes.
 - Displaying all reviewers, sorted by reviewer.
+
+### Advantage of displaying one festival
+The first year, reviewers performance is calculated as function of [pre- and post-attendance judgements](https://github.com/maar35/film-festival-planner/wiki/Reviewers#terminology), which is useful for the next years pre-attendance judgements.
+This also means that when filling pre-attendance judgements in the second year, they will be corrected by what was concluded the previous year.
+In the "all festivals" state, the second year reviewer performance is not calculated from the judgements of that year, but from all judgements. So what users didn't know in their pre-attendance judgments the previous year is still in the formula, what could make the third year pre-attendance judgements less precise.
 
 ## Details dropdown
 Furthermore, hovering over the name of a reviewer with judged films displays the reviewer's details dropdown.
