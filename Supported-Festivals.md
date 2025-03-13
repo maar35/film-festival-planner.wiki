@@ -9,8 +9,8 @@
 
 | Festival | Last supported edition | Parse techniques | Uses parse tools        | Combination handling  | *Sold Out* support | Failures |
 |----------|:----------------------:|------------------|:-----------------------:|-----------------------|:------------------:|----------|
-| IDFA     | 2024    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ |                       |$\color{rgb(255,0,0)}{\textsf{no}}$| Couldn't parse AZ page, added all films URLs by hand|
-| IFFR     | 2025    | `regex`, `Enum`     |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Coinciding screenings |$\color{rgb(255,0,0)}{\textsf{no}}$||
+| IDFA     | 2024    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Coinciding screenings |$\color{rgb(255,0,0)}{\textsf{no}}$| Couldn't parse AZ page, added all films URLs by hand|
+| IFFR     | 2025    | `Enum`, `regex`     |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Coinciding screenings |$\color{rgb(255,0,0)}{\textsf{no}}$||
 | Imagine  | 2024    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ |                       |$\color{rgb(255,0,0)}{\textsf{no}}$||
-| MTMF     | 2024    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Parametrized          |$\color{rgb(0,204,0)}{\textsf{yes}}$||
+| MTMF     | 2025    | `Enum`, `regex`     |$\color{rgb(0,204,0)}{\textsf{yes}}$ | From section name     |$\color{rgb(255,140,0)}{\textsf{not in all cases}}$||
 | NFF      | 2020    | `regex`, `Booleans` |$\color{rgb(255,140,0)}{\textsf{some}}$|                     |$\color{rgb(255,0,0)}{\textsf{no}}$||
