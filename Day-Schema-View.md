@@ -14,6 +14,7 @@ Each screening in the schema features:
 - It's [attendance color](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status).
 - Compact fan attendances.
 - Compact fan ratings.
+- A warning symbol (!) if [XYZ]().
 - A link to its detail view.
 - An info link that makes it the selected screening and displays a summary above the schema.
 - Hovering over the selected screening summary pops up a [screening details subview](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#screening-display).
