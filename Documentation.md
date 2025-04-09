@@ -18,12 +18,11 @@ The Planner was entirely written in C#, but is being [migrated to Django](https:
 
 ### Planner Responsibility
 - Visually display the screenings. [Now being rewritten in Django](https://github.com/maar35/film-festival-planner/wiki/Django-Festival-Planner-Web-Project#screenings), find the C# version [here](https://github.com/maar35/film-festival-planner/wiki/Main-View).
-- Manage availability of fans.
-- Manage tickets of fans for screenings.
-- Manage screening attendance of fans.
 - Provide [information on films](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities).
 - Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities).
-- Allow to [administrate filmfan availability](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability)
+- Allow to [administrate filmfan availability](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability).
+- Provide [screening details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view).
+- Manage [screening attendance statuses XYZ]() of fans.
 - [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans.
 - Let the user [Analyze](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#analyzer) why eligible films were not automatically planned.
 - [Alert](https://github.com/maar35/film-festival-planner/wiki/Alerts) the user on problems.
