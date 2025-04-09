@@ -17,7 +17,7 @@ Each screening in the schema features:
 - Hovering over the selected screening summary pops up a [screening details subview XYZ]().
 
 ## Screening details subview
-The Screening Details Subview is a compact version of the [Screening Details View ZYX]()
+The Screening Details Subview is a compact version of the [Screening Details View](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view)
 It contains screening details, details of the screened film, and several links:
 - Screening status, verbal plus [color]((https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status)).
 - Attending fans.
