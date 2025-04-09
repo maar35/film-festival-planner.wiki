@@ -1,6 +1,8 @@
 # Responsibilities of there Day Schema View
 The Day Schema displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
 
+Below is the Django version, find the C# version [here](https://github.com/maar35/film-festival-planner/wiki/Main-View).
+
 ## Day Schema
 The daily screenings schema view supports:
 - Visualized screenings.
