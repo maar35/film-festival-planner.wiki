@@ -10,4 +10,18 @@ The Screening Details View should display low level details like screened film, 
 - Has Q&A
 
 ## Manage attendance statuses
-For the fans who are marked as to attend the current festival can be marked as t
+The fans who attend the current festival can be marked as:
+- Attending the screening
+- Holding a ticket for the screening
+
+## Film screenings
+All screenings of the screened film are displayed.
+For each screening the details below are given.
+- Link to the screening in the Day Schema
+- Link to the Screening Details view
+- [Screening status XYZ]()
+- Attendants
+- Fans with a ticket
+- Available fans
+- Has Q&A
+
