@@ -13,9 +13,6 @@ The Screening Details View should display low level details like screened film, 
 The fans who attend the current festival can be marked as:
 - Attending the screening
 - Holding a ticket for the screening
-
-For attending fans who do not have a ticket, a warning is given (Jane needs a ticket), just as for fans who have a ticket but do not attend (John should sell).
-
 ## Film screenings
 All screenings of the screened film are displayed.
 For each screening the details below are given.
@@ -26,3 +23,7 @@ For each screening the details below are given.
 - Fans with a ticket
 - Available fans
 - Has Q&A
+
+For attending fans who do not have a ticket, a warning is given ($\color{rgb(255, 127, 0)}{\textsf{Jane needs a ticket}}$), just as for fans who have a ticket but do not attend ($\color{rgb(255, 127, 0)}{\textsf{John should sell}}$).
+
+In these cases, the screening is displayed with a warning symbol in the Day Schema.
