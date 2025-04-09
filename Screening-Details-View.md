@@ -14,14 +14,15 @@ The fans who attend the current festival can be marked as:
 - Attending the screening
 - Holding a ticket for the screening
 
+For attending fans who do not have a ticket, a warning is given (Jane needs a ticket), just as for fans who have a ticket but do not attend (John should sell).
+
 ## Film screenings
 All screenings of the screened film are displayed.
 For each screening the details below are given.
 - Link to the screening in the Day Schema
 - Link to the Screening Details view
-- [Screening status XYZ]()
+- [Screening status](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status)
 - Attendants
 - Fans with a ticket
 - Available fans
 - Has Q&A
-
