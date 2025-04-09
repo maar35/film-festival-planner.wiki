@@ -14,7 +14,7 @@ Each screening in the schema features:
 - Compact fan ratings.
 - A link to its detail view.
 - An info link that makes it the selected screening and displays a summary above the schema.
-- Hovering over the selected screening summary pops up a [screening details subview XYZ]().
+- Hovering over the selected screening summary pops up a [screening details subview](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#screening-display).
 
 ## Screening details subview
 The Screening Details Subview is a compact version of the [Screening Details View](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view)
