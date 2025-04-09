@@ -36,6 +36,7 @@ All responsibilities:
 ### Screenings
 The screenings view of C# is being rewritten in Django.
 
+#### Day Schema
 The main view displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
 
 The daily screenings schema view now supports:
@@ -46,6 +47,7 @@ The daily screenings schema view now supports:
 - Selecting screenings (rudimentarily).
 - Extensive details of the selected screening.
 
+#### Screening details
 The screening details view responsibilities:
 - Display screening details.
 - Allow screening attendance to be maintained.
