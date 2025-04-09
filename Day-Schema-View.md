@@ -28,5 +28,5 @@ It contains screening details, details of the screened film, and several links:
 - Q&A indication.
 - Film subsection.
 - Film description.
-- Details of all screenings of the screened film.
+- Details of all [screenings of the screened film](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#film-screenings).
 
