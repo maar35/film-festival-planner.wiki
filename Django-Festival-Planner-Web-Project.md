@@ -18,7 +18,6 @@ Responsible for access of users to the Film Rating apps.
 ### Availabilities
 Responsible for [maintenance of fan availability](https://github.com/maar35/film-festival-planner/wiki/Availabilities#responsibilities-of-the-availabilities-page) on festival days.
 
-
 ### Festivals
 Allows users to switch to their festival of choice.
 
@@ -34,7 +33,16 @@ All responsibilities:
 - An admin user can switch to another fan as to represent that fan while judging films.
 
 ### Screenings
-The screenings view of C# is being rewritten in Django.
+The `screenings` app includes a day schema view, a screening details view, a planner view and a calendar view.
+
+Responsibilities are:
+- Visualize screenings in the Day Schema
+- Provide screening details
+- Display all screenings of the screened film
+- Manage attendances an tickets
+- Provide a view to automatically plan screenings of a festival
+- Support to make calendar items of all attended screenings of a festival
+
 
 #### Day Schema
 The main view displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
