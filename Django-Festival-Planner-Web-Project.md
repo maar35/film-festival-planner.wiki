@@ -43,18 +43,6 @@ Responsibilities are:
 - Provide a view to automatically plan screenings of a festival
 - Support to make calendar items of all attended screenings of a festival
 
-
-#### Day Schema
-The main view displays a time scale horizontally and a list of screens vertically, creating a canvas to visualize screenings by screen, starttime and duration.
-
-The daily screenings schema view now supports:
-- Visualized screenings.
-- Visualize fan availability.
-- Each screening has a link to its detail view.
-- [Attendance colors](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status).
-- Selecting screenings (rudimentarily).
-- Extensive details of the selected screening.
-
 #### Screening details
 The screening details view responsibilities:
 - Display screening details.
