@@ -26,4 +26,4 @@ For each screening the details below are given.
 
 For attending fans who do not have a ticket, a warning is given ($\color{rgb(255, 127, 0)}{\textsf{Jane needs a ticket}}$), just as for fans who have a ticket but do not attend ($\color{rgb(255, 127, 0)}{\textsf{John should sell}}$).
 
-In these cases, the screening is displayed with a warning symbol in the Day Schema.
+In these cases, the screening is displayed with a warning symbol in the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#responsibilities-of-there-day-schema-view).
