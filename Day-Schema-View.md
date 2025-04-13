@@ -16,6 +16,7 @@ Each screening in the schema features:
 - Compact fan attendances.
 - Compact fan ratings.
 - A warning symbol ($\color{rgb(255, 127, 0)}{\textsf{!}}$) if one or more tickets for this screening should be bought or sold.
+- A symbol ($\color{rgb(255, 219, 0)}{\textsf{?}}$) indicating that one of more tickets for this screening are not confirmed.
 - A link to its detail view.
 - An info link that makes it the selected screening and displays the selected screening summary.
 
