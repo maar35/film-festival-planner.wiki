@@ -1,12 +1,17 @@
-# Alerts
+# Warnings
 Below the warning system written in Django code is described.
 
 The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c), which is being decommissioned, is documented [here](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c)
 
-In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
-These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad), but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
+### Summary
+Warnings in the web app are visible in
+- The screenings in the daily schema to which warnings apply
+- The Warnings view
+- The floating Warning Statistics mini-view
 
-## Warnings dialog
+## Screening warnings
+
+**BLA**
 When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
 
 The Warnings dialog displays a list of all screenings that need alerts.
@@ -18,7 +23,9 @@ This allows ticket problems to be solved within the Warnings dialog.
 
 When changing the ticket status, the user is protected against [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
 
-## Screening warnings
+## Warnings view
+
+**BLA**
 Screening warnings concern unfortunate planned screenings.
 
 Warning types are:
@@ -30,7 +37,25 @@ In all these cases, a warning symbol (a yellow triangle with an exclamation mark
 
 If applicable, the warning type is displayed in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
 
-## Ticket problems
+## Floating warning statistics mini-view
+
+## Warning types
+Below are the different warning types. They fall in three categories, indicated with symbols as displayed in the table.
+| Warning type              | Warning category            | Symbol | Frame color |
+|:--------------------------|:----------------------------|:------:|:------------|
+| Attends same film         | Attendance warning          | ⛔ |                           |
+| Attends overlapping       | Attendance warning          | ⛔ |$\color{rgb(176, 0, 176)} {\textsf{Purple}}$ |
+| Attends while unavailable | Attendance warning          | ⛔ |$\color{rgb(38, 255, 176)} {\textsf{Aqua}}$  | 
+| Needs ticket              | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ |                          |
+| Awaits confirmation       | Ticket confirmation warning | ? | |
+| Should sell ticket        | Ticket buy sell warning     | ! | |
+
+Attendance warning symbol
+Ticket buy sell warning symbol
+Ticket confirmation warning symbol
+
+
+**BLA**
 Ticket problems concern the need for, or superfluousness of, tickets for screenings.
 
 The ticket status values are:
