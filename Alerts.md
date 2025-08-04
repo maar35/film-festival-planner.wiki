@@ -1,7 +1,7 @@
 # Alerts
 Below the warning system written in Django code is described.
 
-The old C# alert system, with is being decommissioned, is documented [hre](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c)
+The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c), which is being decommissioned, is documented [here](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c)
 
 In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
 These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad), but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
