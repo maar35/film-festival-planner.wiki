@@ -1,6 +1,9 @@
 # Alerts in C#
-N.B. the C# code is being decommissioned.
+Below the alerts in C# are documented.
 
+This code is being replaced by the [Django warning views](https://github.com/maar35/film-festival-planner/wiki/Alerts#alerts).
+
+### Summary of the C# alerts
 In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
 These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad), but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
 
