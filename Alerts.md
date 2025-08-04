@@ -1,4 +1,6 @@
 # Alerts
+Here the warning system in the new Django code will be written.
+
 In the toolbar, two kinds of alerts are displayed, screening warnings and ticket problems.
 These situations are also apparent from symbols displayed on [screening labels](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) and [click pads](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad), but since they persist when the user navigates away from such screenings, they are summarized in the tool bar.
 
