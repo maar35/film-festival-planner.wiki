@@ -14,16 +14,18 @@ Below are the different warning types. They fall in three categories, indicated 
 
 - Attendance warnings, important to fix because they mostly indicate impossible situations
 - Ticket buy sell warnings, the film fan needs actively fix these situations, attending a screening but having no ticket, or having a ticket but not attending
-- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed (and then administrate it in the [Film Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page)
+- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed (and then administrate it in the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page)
 
-Warning categories:
+### Warning categories
+Here are the warning categories that have been defined:
 | Warning category            | Symbol                                  | Wording color                                |
 |:----------------------------|:---------------------------------------:|:---------------------------------------------|
 | Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{Red}}$     |
 | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$ |
 | Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Yellow}}$ |
 
-Warnings:
+### Warnings
+These warning types are currently recognized:
 | Warning type              | Warning category                        | Description |
 |:--------------------------|:---------------------------------------:|:--------------|
 | Attends same film         | ⛔                                      | One fan attends the same film more than once |
@@ -35,17 +37,6 @@ Warnings:
 
 ## Screening warnings
 
-**BLA**
-When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
-
-The Warnings dialog displays a list of all screenings that need alerts.
-
-A screening in the list can be clicked to navigate to it's [day schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) and open it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
-
-To the right of each screening in the list is checkbox labeled 'Tickets' with the same effect as the 'Tickets bought' checkbox in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
-This allows ticket problems to be solved within the Warnings dialog.
-
-When changing the ticket status, the user is protected against [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
 
 ## Warnings view
 
@@ -60,8 +51,26 @@ Warning types are:
 In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) of the screening concerned.
 
 If applicable, the warning type is displayed in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
+**BLA**
+When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
+
+The Warnings dialog displays a list of all screenings that need alerts.
+
+A screening in the list can be clicked to navigate to it's [day schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) and open it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
+
+To the right of each screening in the list is checkbox labeled 'Tickets' with the same effect as the 'Tickets bought' checkbox in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
+This allows ticket problems to be solved within the Warnings dialog.
+
+When changing the ticket status, the user is protected against [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
 
 ## Floating warning statistics mini-view
+In some views, esp. the Day Schema view, on the top-right of the screen, a floating mini-view is displayed.
+
+It shows:
+- The total number of warnings in the festival
+- An extra line with the number of warnings per [warning category](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
+
+Clicking on the total number of warning opens the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/_edit#warnings-view).
 
 
 **BLA**
