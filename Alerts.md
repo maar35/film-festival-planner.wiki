@@ -14,7 +14,7 @@ Below are the different warning types. They fall in three categories, indicated 
 
 - Attendance warnings, important to fix because they mostly indicate impossible situations
 - Ticket buy sell warnings, the film fan needs actively fix these situations, attending a screening but having no ticket, or having a ticket but not attending
-- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed
+- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed (and then administrate it in the [Film Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page)
 
 Warning categories:
 | Warning category            | Symbol                                  | Wording color                                |
