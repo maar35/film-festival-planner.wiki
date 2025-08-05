@@ -12,18 +12,15 @@ Warnings in the web app are visible in:
 The [next chapter](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-types) gives an overview of the warnings in the app.
 
 ## Warning types
-Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table:
-- Attendance warnings, important to fix because they mostly indicate impossible situations
-- Ticket buy sell warnings, the film fan needs actively fix these situations, attending a screening but having no ticket, or having a ticket but not attending
-- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed (and then administrate it in the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page)
+Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table below.
 
 ### Warning categories
 Here are the warning categories that have been defined:
-| Warning category            | Symbol                                  | Wording example in category color |
-|:----------------------------|:---------------------------------------:|:----------------------------------|
-| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{John attends overlapping}}$ |
-| Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Paul needs a ticket}}$ |
-| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Janis awaits confirmation}}$ |
+| Warning category            | Symbol                                  | Wording example in category color | Remarks |
+|:----------------------------|:---------------------------------------:|:----------------------------------|:--------|
+| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{John attends overlapping}}$ | Important to fix (in the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) or the [Warnings](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view) page) because they mostly indicate impossible situations |
+| Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Paul needs a ticket}}$ | The film fan needs actively fix these situations: attending a screening but having no ticket, or having a ticket but not attending |
+| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Janis awaits confirmation}}$ | A bit more passive for the fan since only waiting till a ticket is confirmed is required (plus administrating it on the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page) |
 
 ### Warnings
 These warning types are currently recognized:
@@ -49,7 +46,7 @@ The Warnings dialog displays a table with as rows all warnings and the screening
 The columns are as follows:
 - Film title
 - Screening, as link to the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View)
-- Link to the [Screening Details]() TODO page
+- Link to the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page
 - Fan, can be filtered as to display all screenings that have warnings for the selected fan
 - Warning, can be filtered as to display all screenings that have the warning type selected
 - Symbol, see [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
