@@ -7,9 +7,9 @@ The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/A
 Warnings in the web app are visible in:
 - The [screenings in the daily schema](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-on-screenings-in-the-day-schema) to which warnings apply
 - The [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view)
-- The [floating Warning Statistics mini-view](https://github.com/maar35/film-festival-planner/wiki/Alerts/_edit#floating-warning-statistics-mini-view)
+- The [floating Warning Statistics mini-view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#floating-warning-statistics-mini-view)
 
-The next chapter gives an overview of the warnings in the app.
+The [next chapter](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-types) gives an overview of the warnings in the app.
 
 ## Warning types
 Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table:
@@ -44,21 +44,16 @@ If warnings apply to a screening, the [warning categories](https://github.com/ma
 Also, on the left of the top line, a warning triangle ⚠︎ appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
 
 ## Warnings view
+The Warnings dialog displays a table with as rows all warnings and the screenings and fans concerned.
 
-**BLA**
-Screening warnings concern unfortunate planned screenings.
-
-**BLA**
-When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
-
-The Warnings dialog displays a list of all screenings that need alerts.
-
-A screening in the list can be clicked to navigate to it's [day schema](https://github.com/maar35/film-festival-planner/wiki/Main-View#daily-schema) and open it's [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
-
-To the right of each screening in the list is checkbox labeled 'Tickets' with the same effect as the 'Tickets bought' checkbox in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
-This allows ticket problems to be solved within the Warnings dialog.
-
-When changing the ticket status, the user is protected against [unsaved changes](https://github.com/maar35/film-festival-planner/wiki/Unsaved-changes)
+The columns are as follows:
+- Film title
+- Screening, as link to the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View)
+- Link to the [Screening Details]() TODO page
+- Fan, can be filtered as to display all screenings that have warnings for the selected fan
+- Warning, can be filtered as to display all screenings that have the warning type selected
+- Symbol, see [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
+- Fix dropdown menu, offers a few possibilities to fix the warning, or related warnings
 
 ## Floating warning statistics mini-view
 In some views, esp. the Day Schema view, on the top-right of the screen, a floating mini-view is displayed.
@@ -69,20 +64,5 @@ It shows:
 
 Clicking on the total number of warning opens the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
 
-
-**BLA**
-Ticket problems concern the need for, or superfluousness of, tickets for screenings.
-
-The ticket status values are:
-| Ticket Status | `Me` attends | Tickets bought | Frame color |
-|:--------------|:------------:|:--------------:|:------------|
-| `NoTicketsNeeded` | 𐄂 | 𐄂 |                           |
-| `MustBuyTickets`  | ✓ | 𐄂 |$\color{rgb(176, 0, 176)} {\textsf{Purple}}$ |
-| `MustSellTickets` | 𐄂 | ✓ |$\color{rgb(38, 255, 176)} {\textsf{Aqua}}$  | 
-| `TicketsArranged` | ✓ | ✓ |                           |
-
-Of these, `MustBuyTickets` and `MustSellTickets` are considered problems.
-
-In case of ticket problems, the screening's [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) gets a colored frame, Purper for `MustBuyTickets`, Aqua for `MustSellTickets`. The [screening label](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-label) background will be colored Purple or Aqua likewise.
 
 
