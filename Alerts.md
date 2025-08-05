@@ -41,7 +41,7 @@ If warnings apply to a screening, the [warning categories](https://github.com/ma
 Also, on the left of the top line, a warning triangle ⚠︎ appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
 
 ## Warnings view
-The Warnings dialog displays a table with as rows all warnings and the screenings and fans concerned.
+The Warnings view displays a table with as rows all warnings and the screenings and fans concerned.
 
 The columns are as follows:
 - Film title
