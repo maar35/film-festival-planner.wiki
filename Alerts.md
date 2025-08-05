@@ -36,9 +36,11 @@ These warning types are currently recognized:
 | Should sell ticket        | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan has a ticket for a screening that he (mf+) doesn't attend |
 
 ## Screening warnings
-In the [Daily Schema]() TODO, screenings are being visualized.
+In the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View), screenings are being visualized.
 
-If warnings apply to a screening, the [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories) are displayed on the second line of the screening representation. Clicking on the warning part will open the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view). 
+If warnings apply to a screening, the [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories) are displayed on the second line of the screening representation. Clicking on the warning part will open the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
+
+Also, on the left of the first line, a yellow warning triangle /!\ TODO appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
 
 ## Warnings view
 
