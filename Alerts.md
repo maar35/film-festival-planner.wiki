@@ -36,21 +36,15 @@ These warning types are currently recognized:
 | Should sell ticket        | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan has a ticket for a screening that he (mf+) doesn't attend |
 
 ## Screening warnings
+In the [Daily Schema]() TODO, screenings are being visualized.
 
+If warnings apply to a screening, the [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories) are displayed on the second line of the screening representation. Clicking on the warning part will open the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view). 
 
 ## Warnings view
 
 **BLA**
 Screening warnings concern unfortunate planned screenings.
 
-Warning types are:
-- Multiple screenings of the same film attended
-- Screenings attended that overlap in time
-- Screening attended that is screened when the film fan is unavailable
-
-In all these cases, a warning symbol (a yellow triangle with an exclamation mark ⚠️) appears in the [click pad](https://github.com/maar35/film-festival-planner/wiki/Main-View#screening-click-pad) of the screening concerned.
-
-If applicable, the warning type is displayed in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
 **BLA**
 When the Screening Warnings or the Ticket Problems toolbar items are clicked, the Warnings dialog appears.
 
@@ -70,7 +64,7 @@ It shows:
 - The total number of warnings in the festival
 - An extra line with the number of warnings per [warning category](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
 
-Clicking on the total number of warning opens the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/_edit#warnings-view).
+Clicking on the total number of warning opens the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
 
 
 **BLA**
