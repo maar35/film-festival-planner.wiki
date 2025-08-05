@@ -9,6 +9,23 @@ Warnings in the web app are visible in
 - The Warnings view
 - The floating Warning Statistics mini-view
 
+## Warning types
+Below are the different warning types. They fall in three categories, indicated with symbols as displayed in the table.
+
+- Attendance warnings, important to fix because they indicate impossible situations.
+- Ticket buy sell warnings, the film fan needs actively fix these situations, being attending but have no ticket, or having a ticket but not attending
+- Ticket confirmation warnings, the fan should passively wait till a ticket is conformed
+
+
+| Warning type              | Warning category            | Symbol | Wording color |
+|:--------------------------|:----------------------------|:------:|:--------------|
+| Attends same film         | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ |
+| Attends overlapping       | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ |
+| Attends while unavailable | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ | 
+| Needs ticket              | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$ |
+| Awaits confirmation       | Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Yellow}}$|
+| Should sell ticket        | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$|
+
 ## Screening warnings
 
 **BLA**
@@ -38,21 +55,6 @@ In all these cases, a warning symbol (a yellow triangle with an exclamation mark
 If applicable, the warning type is displayed in the [Screening Info dialog](https://github.com/maar35/film-festival-planner/wiki/Screening-Info-dialog-responsibilities).
 
 ## Floating warning statistics mini-view
-
-## Warning types
-Below are the different warning types. They fall in three categories, indicated with symbols as displayed in the table.
-| Warning type              | Warning category            | Symbol | Frame color |
-|:--------------------------|:----------------------------|:------:|:------------|
-| Attends same film         | Attendance warning          | ⛔ |                           |
-| Attends overlapping       | Attendance warning          | ⛔ |$\color{rgb(176, 0, 176)} {\textsf{Purple}}$ |
-| Attends while unavailable | Attendance warning          | ⛔ |$\color{rgb(38, 255, 176)} {\textsf{Aqua}}$  | 
-| Needs ticket              | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ |                          |
-| Awaits confirmation       | Ticket confirmation warning | ? | |
-| Should sell ticket        | Ticket buy sell warning     | ! | |
-
-Attendance warning symbol
-Ticket buy sell warning symbol
-Ticket confirmation warning symbol
 
 
 **BLA**
