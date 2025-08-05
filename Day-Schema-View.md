@@ -15,7 +15,7 @@ Each screening in the schema features:
 - The [attendance color](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status).
 - Compact fan attendances and ratings.
   Turns green on hovering and clicking makes the screening the selected screening.
-- A [warning]() TODO symbol (⛔ for attendance clashes, $\color{rgb(255, 127, 0)}{\textsf{!}}$ if one or more tickets for this screening should be bought or sold, $\color{rgb(255, 219, 0)}{\textsf{?}}$ indicating unconfirmed tickets.
+- A [warning](https://github.com/maar35/film-festival-planner/wiki/Alerts#warning-categories) symbol (⛔ for attendance clashes, $\color{rgb(255, 127, 0)}{\textsf{!}}$ if one or more tickets for this screening should be bought or sold, $\color{rgb(255, 219, 0)}{\textsf{?}}$ indicating unconfirmed tickets.
   Turns orange on hovering and clicking opens the [Warnings]() TODO view.
 - A link to its detail view.
 
