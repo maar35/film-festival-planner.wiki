@@ -9,18 +9,20 @@ Warnings in the web app are visible in:
 - The [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view)
 - The [floating Warning Statistics mini-view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#floating-warning-statistics-mini-view)
 
-The [next chapter](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-types) gives an overview of the warnings in the app.
+The [next chapter](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-types) gives an overview of the different warnings.
 
 ## Warning types
-Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table below.
+Here, the different warning types are explained. They fall into three categories, indicated by symbols as displayed in the table below.
 
 ### Warning categories
-Here are the warning categories that have been defined:
+Below, the warning categories that have been defined are listed.
+
+Warnings can be fixed in the [Screening Details view](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) or in the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
 | Warning category            | Symbol                                  | Wording example in category color | Remarks |
 |:----------------------------|:---------------------------------------:|:----------------------------------|:--------|
-| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{John attends overlapping}}$ | Important to fix (in the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) or the [Warnings](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view) page) because they mostly indicate impossible situations |
+| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{John attends overlapping}}$ | Important to fix because they mostly indicate impossible situations |
 | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Paul needs a ticket}}$ | The film fan needs actively fix these situations: attending a screening but having no ticket, or having a ticket but not attending |
-| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Janis awaits confirmation}}$ | A bit more passive for the fan since only waiting till a ticket is confirmed is required (plus administrating it on the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page) |
+| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Janis awaits confirmation}}$ | A bit more passive for the fan since only waiting till a ticket is confirmed is required |
 
 ### Warnings
 These warning types are currently recognized:
@@ -38,7 +40,7 @@ In the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Sch
 
 If warnings apply to a screening, the [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories) are displayed on the second line of the screening representation. Clicking on the warning part will open the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
 
-Also, on the left of the top line, a warning triangle ⚠︎ appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
+Also, on the left of the top line of the screening representation, a warning triangle ⚠︎ appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
 
 ## Warnings view
 The Warnings view displays a table with as rows all warnings and the screenings and fans concerned.
@@ -50,7 +52,13 @@ The columns are as follows:
 - Fan, can be filtered as to display all screenings that have warnings for the selected fan
 - Warning, can be filtered as to display all screenings that have the warning type selected
 - Symbol, see [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
-- Fix dropdown menu, offers a few possibilities to fix the warning, or related warnings
+- Fixes dropdown menu, offers a few possibilities to fix the warning, or related warnings
+
+### Fixes dropdown menu
+For ticket warnings, the Fixes dropdown menu offers:
+- To fix the warning for this fan and this screening
+- To fix the warning for all attendants of this screening
+- To fix the warning for all screenings this fan attends
 
 ## Floating warning statistics mini-view
 In some views, esp. the Day Schema view, on the top-right of the screen, a floating mini-view is displayed.
