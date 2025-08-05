@@ -8,7 +8,7 @@ The daily screenings schema view supports:
 - Visualized screenings.
 - Visualized fan availability.
 - Navigation to other festival days.
-- Selected screening summary with popup displaying [details](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#screening-display).
+- Details drop-down pane (if a screening is the selected screening), displaying information on the selected screening including links to the film page, to other screenings of the same film, to details of all filmscreenins ABC [details](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#screening-display).
 
 ## Screening appearance
 Each screening in the schema features:
