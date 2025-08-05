@@ -1,30 +1,37 @@
 # Warnings
-Below the warning system written in Django code is described.
+On this page the warning system in the web app is described.
 
-The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c), which is being decommissioned, is documented [here](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c)
+The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c), which is being decommissioned, is documented [here](https://github.com/maar35/film-festival-planner/wiki/Alerts-in-C%23#alerts-in-c).
 
 ### Summary
-Warnings in the web app are visible in
+Warnings in the web app are visible in:
 - The screenings in the daily schema to which warnings apply
 - The Warnings view
 - The floating Warning Statistics mini-view
 
 ## Warning types
-Below are the different warning types. They fall in three categories, indicated with symbols as displayed in the table.
+Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table.
 
-- Attendance warnings, important to fix because they indicate impossible situations.
-- Ticket buy sell warnings, the film fan needs actively fix these situations, being attending but have no ticket, or having a ticket but not attending
-- Ticket confirmation warnings, the fan should passively wait till a ticket is conformed
+- Attendance warnings, important to fix because they mostly indicate impossible situations
+- Ticket buy sell warnings, the film fan needs actively fix these situations, attending a screening but having no ticket, or having a ticket but not attending
+- Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed
 
+Warning categories:
+| Warning category            | Symbol                                  | Wording color                                |
+|:----------------------------|:---------------------------------------:|:---------------------------------------------|
+| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{Red}}$     |
+| Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$ |
+| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Yellow}}$ |
 
-| Warning type              | Warning category            | Symbol | Wording color |
-|:--------------------------|:----------------------------|:------:|:--------------|
-| Attends same film         | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ |
-| Attends overlapping       | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ |
-| Attends while unavailable | Attendance warning          | ⛔ | $\color{rgb(255, 38, 0)} {\textsf{Red}}$ | 
-| Needs ticket              | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$ |
-| Awaits confirmation       | Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Yellow}}$|
-| Should sell ticket        | Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$|
+Warnings:
+| Warning type              | Warning category                        | Description |
+|:--------------------------|:---------------------------------------:|:--------------|
+| Attends same film         | ⛔                                      | One fan attends the same film more than once |
+| Attends overlapping       | ⛔                                      | A fan attends overlapping screenings |
+| Attends while unavailable | ⛔                                      | A fan attends a screening while being (partly) unavailable | 
+| Needs ticket              | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan attends a screening but has no ticket |
+| Awaits confirmation       | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | A fan attends a screening, has a ticket but awaits confirmation |
+| Should sell ticket        | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan has a ticket for a screening that he (mf+) doesn't attend |
 
 ## Screening warnings
 
