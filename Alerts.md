@@ -5,24 +5,25 @@ The [old C# alert system](https://github.com/maar35/film-festival-planner/wiki/A
 
 ### Summary
 Warnings in the web app are visible in:
-- The screenings in the daily schema to which warnings apply
-- The Warnings view
-- The floating Warning Statistics mini-view
+- The [screenings in the daily schema](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-on-screenings-in-the-day-schema) to which warnings apply
+- The [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view)
+- The [floating Warning Statistics mini-view](https://github.com/maar35/film-festival-planner/wiki/Alerts/_edit#floating-warning-statistics-mini-view)
+
+The next chapter gives an overview of the warnings in the app.
 
 ## Warning types
-Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table.
-
+Below are the different warning types. They fall in three categories, indicated by symbols as displayed in the table:
 - Attendance warnings, important to fix because they mostly indicate impossible situations
 - Ticket buy sell warnings, the film fan needs actively fix these situations, attending a screening but having no ticket, or having a ticket but not attending
 - Ticket confirmation warnings, a bit more should passive since the fan should wait till a ticket is confirmed (and then administrate it in the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) page)
 
 ### Warning categories
 Here are the warning categories that have been defined:
-| Warning category            | Symbol                                  | Wording color                                |
-|:----------------------------|:---------------------------------------:|:---------------------------------------------|
-| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{Red}}$     |
-| Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Orange}}$ |
-| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Yellow}}$ |
+| Warning category            | Symbol                                  | Wording example in category color |
+|:----------------------------|:---------------------------------------:|:----------------------------------|
+| Attendance warning          | ⛔                                      | $\color{rgb(255, 38, 0)} {\textsf{John attends overlapping}}$ |
+| Ticket buy sell warning     | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | $\color{rgb(255, 127, 0)} {\textsf{Paul needs a ticket}}$ |
+| Ticket confirmation warning | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | $\color{rgb(255, 219, 0)} {\textsf{Janis awaits confirmation}}$ |
 
 ### Warnings
 These warning types are currently recognized:
@@ -30,17 +31,17 @@ These warning types are currently recognized:
 |:--------------------------|:---------------------------------------:|:--------------|
 | Attends same film         | ⛔                                      | One fan attends the same film more than once |
 | Attends overlapping       | ⛔                                      | A fan attends overlapping screenings |
-| Attends while unavailable | ⛔                                      | A fan attends a screening while being (partly) unavailable | 
+| Attends while unavailable | ⛔                                      | A fan attends a screening while not being available during the time span | 
 | Needs ticket              | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan attends a screening but has no ticket |
 | Awaits confirmation       | $\color{rgb(255, 219, 0)} {\textsf{?}}$ | A fan attends a screening, has a ticket but awaits confirmation |
 | Should sell ticket        | $\color{rgb(255, 127, 0)} {\textsf{!}}$ | A fan has a ticket for a screening that he (mf+) doesn't attend |
 
-## Screening warnings
+## Warnings on screenings in the Day Schema
 In the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View), screenings are being visualized.
 
 If warnings apply to a screening, the [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories) are displayed on the second line of the screening representation. Clicking on the warning part will open the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warnings-view).
 
-Also, on the left of the first line, a yellow warning triangle /!\ TODO appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
+Also, on the left of the top line, a warning triangle ⚠︎ appears. When hovering over the triangle, a ticker displays all warnings concerning this screening.
 
 ## Warnings view
 
