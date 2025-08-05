@@ -8,13 +8,13 @@ The daily screenings schema view supports:
 - Visualized screenings.
 - Visualized fan availability.
 - Navigation to other festival days.
-- Details drop-down pane (if a screening is the selected screening), displaying information on the selected screening including links to the film page, to other screenings of the same film, to details of all filmscreenins ABC [details](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View#screening-display).
+- Details drop-down pane (if a screening is the selected screening), displaying information on the selected screening.
 
 ## Screening appearance
 Each screening in the schema features:
 - The [attendance color](https://github.com/maar35/film-festival-planner/wiki/Attendance-Status#attendance-status).
-- Compact fan attendances.
-- Compact fan ratings.
+- Compact fan attendances and ratings.
+  Turns green on hovering and clicking makes the screening the selected screening.
 - A warning symbol ($\color{rgb(255, 127, 0)}{\textsf{!}}$) if one or more tickets for this screening should be bought or sold.
 - A symbol ($\color{rgb(255, 219, 0)}{\textsf{?}}$) indicating that one of more tickets for this screening are not confirmed.
 - A link to its detail view.
