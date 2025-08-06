@@ -69,7 +69,7 @@ For the *attends overlapping* warning:
 
 For the *Attends while unavailable* warning:
 - Delete attendance to this screening
-- A link to the Availability view
+- A link to the [Availability view](https://github.com/maar35/film-festival-planner/wiki/Availabilities#responsibilities-of-the-availabilities-page)
 
 For other warnings, i.e. those concerning tickets:
 - To fix (e.g. create ticket) the warning for this fan and this screening
