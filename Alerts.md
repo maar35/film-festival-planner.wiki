@@ -55,8 +55,24 @@ The columns are as follows:
 - Fixes dropdown menu, offers a few possibilities to fix the warning, or related warnings
 
 ### Fixes dropdown menu
-For ticket warnings, the Fixes dropdown menu offers:
-- To fix the warning for this fan and this screening
+Per warning type, the Fixes dropdown menu offers the following solutions.
+
+For the *attends same film* warning:
+- Delete attendance of this fan to this screening
+- For each other screening of the same film: Delete attendance to the other screening
+- Filter the warnings as to keep the screenings of the film and this fan
+
+For the *attends overlapping* warning:
+- Delete attendance of this fan to this screening
+- For each other overlapping screenings: Delete attendance to the other screening
+- Filter the warnings as to keep the overlapping screenings and this fan
+
+For the *Attends while unavailable* warning:
+- Delete attendance to this screening
+- A link to the Availability view
+
+For other warnings, i.e. those concerning tickets:
+- To fix (e.g. create ticket) the warning for this fan and this screening
 - To fix the warning for all attendants of this screening
 - To fix the warning for all screenings this fan attends
 
