@@ -52,7 +52,7 @@ The columns are as follows:
 - Fan, can be filtered as to display all screenings that have warnings for the selected fan
 - Warning, can be filtered as to display all screenings that have the warning type selected
 - Symbol, see [warning categories](https://github.com/maar35/film-festival-planner/wiki/Alerts/#warning-categories)
-- Fixes dropdown menu, offers a few possibilities to fix the warning, or related warnings
+- [Fixes dropdown menu](https://github.com/maar35/film-festival-planner/wiki/Alerts#fixes-dropdown-menu), offers a few possibilities to fix the warning, or related warnings
 
 ### Fixes dropdown menu
 Per warning type, the Fixes dropdown menu offers the following solutions.
@@ -70,6 +70,7 @@ For the *attends overlapping* warning:
 For the *Attends while unavailable* warning:
 - Delete attendance to this screening
 - A link to the [Availability view](https://github.com/maar35/film-festival-planner/wiki/Availabilities#responsibilities-of-the-availabilities-page)
+- In the header area of the [Availability view](https://github.com/maar35/film-festival-planner/wiki/Availabilities#responsibilities-of-the-availabilities-page), a reminder displays the fan and the period of required availability.
 
 For other warnings, i.e. those concerning tickets:
 - To fix (e.g. create ticket) the warning for this fan and this screening
