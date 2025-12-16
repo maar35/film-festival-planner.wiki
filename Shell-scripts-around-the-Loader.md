@@ -38,7 +38,7 @@ The parser starts with finding relevant web pages and copies the HTML code in fi
 
 ### `_planner_data` directory
 Based on the website data it reads, the parser writes files in the `_planner_data`.
-There are files that represent entities in the app (eg. `films.csv` and `screenings.csv`), a `debug.txt` file and a file that guarantees [unchanging keys XYX]() for films.
+There are files that represent entities in the app (eg. `films.csv` and `screenings.csv`), a `debug.txt` file and a file that guarantees [unchanging keys](https://github.com/maar35/film-festival-planner/wiki/Unique-And-Unchanging-Identifiers#responsibility-to-provide-unique-identifiers) for films.
 Also a config file `local_config.yml` is placed here for festival edition specific constants.
 
 ### `FestivalPlan` directory
