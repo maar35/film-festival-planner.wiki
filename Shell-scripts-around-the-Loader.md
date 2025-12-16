@@ -12,7 +12,7 @@ These scripts reside in the Tools directory (`~/Projects/FilmFestivalPlanner/Too
 ## Usage
 These scripts are used to
 - Backup data
-- Move data to the ["interface" directory](https://github.com/maar35/film-festival-planner/wiki/#interface-directory)
+- Move data to the ["interface" directory](https://github.com/maar35/film-festival-planner/wiki/Shell-scripts-around-the-Loader#interface-directory)
 - Compare data between the["planner data" directory](https://github.com/maar35/film-festival-planner/wiki/#_planner_data-directory) and the "interface" directory
 - Source commonly used functions in `bash` scripts
 
