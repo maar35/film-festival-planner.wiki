@@ -6,7 +6,7 @@ Each piece of technical documentation will have the following mark on top:
 ### _Technical_
 
 # Shell scripts
-Mainly for use in the Loader, some scripts are developed, all written in `bash`.
+Mainly for use in the Loader, some shell scripts are developed, all written in `bash`.
 These scripts reside in the Tools directory (`~/Projects/FilmFestivalPlanner/Tools/`).
 
 ## Usage
