@@ -19,7 +19,7 @@ These scripts are used to
 Also, one-off scripts (like converting a `_bak`, `_bak/_bak`, `_bak/_bak/_bak`, ... hierarchy into archive files in one specific directory) are developed here.
 
 ### `Interface` directory
-In the C# period, data files (`.csv` and `.txt`) were written in the [planner data directory](https://github.com/maar35/film-festival-planner/wiki/Shell-scripts-around-the-Loader#_planner_data-directory) by the parser and moved to the [interface directory](https://github.com/maar35/film-festival-planner/wiki/festivalplan-directory) (`FestivalPlan`) to be used as input for the C# application.
+In the C# period, data files (`.csv` and `.txt`) were written in the [planner data directory](https://github.com/maar35/film-festival-planner/wiki/Shell-scripts-around-the-Loader#_planner_data-directory) by the parser and moved to the [interface directory](https://github.com/maar35/film-festival-planner/wiki/Shell-scripts-around-the-Loader#festivalplan-directory) (`FestivalPlan`) to be used as input for the C# application.
 
 ## Loader directories
 Directories used by the Loader reside in directories that are dedicated to film festival editions.
