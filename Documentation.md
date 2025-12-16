@@ -1,7 +1,7 @@
 The Film Festival Planner project consists of two GitHub projects: the Loader and the Planner.
 
 ## Loader
-The Loader is written in Python, with, for some festivals, the help of Bash scripts.
+The Loader is written in Python, with, for some festivals, the help of [Bash scripts](https://github.com/maar35/film-festival-planner/wiki/Shell-scripts-around-the-Loader#shell-scripts).
 
 ### Loader Responsibility
 - Read [festival websites](https://github.com/maar35/film-festival-planner/wiki/Supported-Festivals)
