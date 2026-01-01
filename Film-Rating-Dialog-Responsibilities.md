@@ -105,6 +105,7 @@ The C# and Django situations are equivalent here.
 - When uncombined, the original ratings are restored
 
 #### Extra in the Django app
+- Only an Admin user can manage alternative titles
 - Alternative Titles Management view to link and unlink films to the main film
 - A list of alternative titles (including the main film) if applicable in the Film Details view, with links to the titles
 - Link to the Alternative Titles Management view in the Film Details view
