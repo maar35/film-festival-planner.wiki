@@ -29,6 +29,7 @@ All responsibilities:
 - Allow users to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#responsibilities-of-the-film-rating-dialog) before attendance and plan a festival program.
 - Allow users to [vote on films](https://github.com/maar35/film-festival-planner/wiki/Reviewers#summary) after attendance
 - Display a [list of reviewers](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page) with the difference between votes and ratings per film fan.
+- Allow an admin to [manage alternative titles XYZ]()
 - An admin user can dump the ratings for use in the C# version.
 - An admin user can switch to another fan as to represent that fan while judging films.
 
