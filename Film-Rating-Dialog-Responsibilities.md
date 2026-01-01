@@ -97,9 +97,17 @@ In order to realize type matching, someone in the team should learn (e.g.`) Java
 For the time being, only the *Visit Website* button has it, plus the *Subsection Labels*
 
 ### Combine titles that refer to the same film
+The C# and Django situations are equivalent here.
+
 - Different titles that refer to the same film can be combined into one film, e.g. "Riders of Justice" and "Opening Night: Riders of Justice"
 - This guarantees that the combined films get the same ratings
 - Combined films can be uncombined
+- When uncombined, the original ratings are restored
+
+#### Extra in the Django app
+- Alternative Titles Management view to link and unlink films to the main film
+- A list of alternative titles (including the main film) if applicable in the Film Details view, with links to the titles
+- Link to the Alternative Titles Management view in the Film Details view
 
 ### Keep data in a database
 All data that is handled with Django code should be in a database. In the process, also C# code should use that database.
