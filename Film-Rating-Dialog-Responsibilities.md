@@ -30,6 +30,7 @@ Of the general responsibilities above, the following are included in the Django 
 - [Redirect to film web site](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#redirect-to-film-website)
 - Filtering is complete, [these filters](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/django-situation) are implemented.
 - [Support finding titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities/django-situation)
+- [Combine titles that refer to the same film](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film)
 
 #### Responsibilities only in Django
 New responsibilities, only included in the Django version:
