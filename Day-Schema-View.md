@@ -7,7 +7,8 @@ Below is the Django version, find the C# version [here](https://github.com/maar3
 The daily screenings schema view supports:
 - Visualized screenings.
 - Visualized fan availability.
-- Navigation to other festival days.
+- Floating panel to navigate to other festival days.
+- Floating warning panel with link to the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-view).
 - Drop-down revealing details of the selected screening (if any).
 
 ## Screening appearance
@@ -16,7 +17,7 @@ Each screening in the schema features:
 - [Compact fan attendances and ratings](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View/#fans-attendances-and-ratings-string).
   Turns green on hovering and clicking makes the screening the selected screening.
 - One or more [warning symbols](https://github.com/maar35/film-festival-planner/wiki/Alerts#warning-categories) (⛔ for attendance clashes, $\color{rgb(255, 127, 0)}{\textsf{!}}$ if one or more tickets for this screening should be bought or sold, $\color{rgb(255, 219, 0)}{\textsf{?}}$ indicating unconfirmed tickets.
-  Turns orange on hovering and clicking opens the [Warnings](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-view) view.
+  Turns orange on hovering and clicking opens the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-view).
 - A link to its detail view.
 
 ### Fans attendances and ratings string
