@@ -38,6 +38,26 @@ In user stories:
 - Checkbox labels should *not* end in periods.
 
 ## Test Procedure
+### Python
+For the Loader project, the preferred test method is `unittest`, for Django of course `TestCase` (import from `django.test`).
+
+#### Loader
+Test by typing this in `bash`:
+```
+cd ~/Projects/FilmFestivalPlanner/FilmFestivalLoader
+python -m unittest discover Tests/
+```
+
+#### Planner
+We are working on a fully covering regression test to test Django code.
+
+From `bash` type:
+```
+cd ~/Projects/FilmFestivalPlanner/FestivalPlanner
+./manage.py test
+```
+
+### C# (being decommissioned)
 Testing in this project used to mean that before reviewing, the committed code is tested on my Mac mini and my MacBook Air.
 
 But, as all of the code and documentation, this is work in progress, see [testing](https://github.com/maar35/film-festival-planner/wiki/Testing) for currently prescribed testing.
