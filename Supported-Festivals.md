@@ -12,5 +12,5 @@
 | IDFA     | 2025    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Coinciding screenings     |$\color{rgb(255,0,0)}{\textsf{no}}$|-|
 | IFFR     | 2026    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ | From the film webpage     |$\color{rgb(255,0,0)}{\textsf{no}}$|$\color{rgb(0,204,0)}{\textsf{supported}}$|
 | Imagine  | 2025    | `Enum`              |$\color{rgb(0,204,0)}{\textsf{yes}}$ | Filter out screened films |$\color{rgb(255,0,0)}{\textsf{no}}$|-|
-| MTMF     | 2026    | `Enum`, `regex`     |$\color{rgb(0,204,0)}{\textsf{yes}}$ | From section name         |$\color{rgb(255,140,0)}{\textsf{not in all cases}}$|-|
+| MTMF     | 2026    | `Enum`, `regex`     |$\color{rgb(0,204,0)}{\textsf{yes}}$ | From screened films       |$\color{rgb(255,140,0)}{\textsf{not in all cases}}$|$\color{rgb(0,204,0)}{\textsf{not applicable}}$|
 | NFF      | 2020    | `regex`, `Booleans` |$\color{rgb(255,140,0)}{\textsf{some}}$|                         |$\color{rgb(255,0,0)}{\textsf{no}}$|-|
