@@ -1,4 +1,8 @@
 # Functionality concerning Film Info
+This is a description of the non-mandatory film properties, from the perspective of the obsolete C# version.
+
+All this functionality plus more is included in the Django [Film Details View @@@]()
+
 ## Accessing Film Info
 Film Info is displayed in the [Film Info Dialog](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities). This is called form the following places.
 - From the [Screening View]() (Daily Program View)
