@@ -47,7 +47,7 @@ If the film is screened in one or more combination programs, the programs are li
 ## User ratings
 
 ## Screening lists
-A table lists all screenings of the film, with links to the Day Schema and the [Screening Details @@@ ]() pages.
+A table lists all screenings of the film, with links to the Day Schema and the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view) pages.
 
 If the film is screened in one or more combinations, the screenings of each combination are listed.
 
