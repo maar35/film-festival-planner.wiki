@@ -6,7 +6,7 @@ These details are provided if found by the parser and exist:
 - Film
 - Screen
 - Start date and time
-- Film details
+- [Film details](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#film-details-view)
 - Film website
 - Film description
 - Screening duration
