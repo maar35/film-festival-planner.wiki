@@ -5,11 +5,13 @@ Except [film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Inf
 - Film ID (per festival)
 - Duration
 - Title
-- Title language (so articles can be identified for sorting)
-- Sorted title (can sometimes be found on festival websites for specific sort orders)
-- Sequence number (to be able to sort in any way)
+- Title Language (so articles can be identified for sorting)
+- Sort Title (can sometimes be found on festival websites for specific sort orders)
+- Main Title (as linked to alternative titles of the same film)
+- Sequence Number (to be able to sort in any way)
 - [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
-- [Medium category](https://github.com/maar35/film-festival-planner/wiki/medium-category)
+- [Medium Category](https://github.com/maar35/film-festival-planner/wiki/medium-category)
+- [Reviewer @@@]()
 - URL to the film's festival page
 
 ## Medium Category
