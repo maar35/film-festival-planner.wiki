@@ -1,4 +1,6 @@
 # Film details view
+**This page is under construction**
+
 This page describes the film properties as displayed on the Film Details page in Django.
 
 The decommissioned C# version is described [here](https://github.com/maar35/film-festival-planner/wiki/Film-Info#functionality-concerning-film-info).
@@ -16,14 +18,15 @@ The Film Details page feature the following:
 - Links to alternative titles when applicable.
 
 ## Alternative titles
-If the film has at
-alternatieve titles, these are listed as links.
+If the film has alternatieve titles, these are listed as links.
 
 When no alternative titles exist, a link allows to create them.
 
 ## Screened films
+If the film is a combination program, it's screened films are listed as links.
 
 ## Combination programs
+If the film is screened in one or more combination programs, the programs are listed as links.
 
 ## Simple properties
 - Duration
@@ -44,3 +47,7 @@ When no alternative titles exist, a link allows to create them.
 ## User ratings
 
 ## Screening lists
+A table lists all screenings of the film, with links to the Day Schema and the [Screening Details @@@ ]() pages.
+
+If the film is screened in one or more combinations, the screenings of each combination are listed.
+
