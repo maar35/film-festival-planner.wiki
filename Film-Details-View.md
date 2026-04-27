@@ -47,6 +47,8 @@ A table of ratings of the film is displayed for selected filmfans (those for who
 
 The current user can maintain his or her own rating.
 
+You might be interested in the [differences between the C# and Django versions](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#allow-rating-management).
+
 ## Screening lists
 A table lists all screenings of the film, with links to the Day Schema and the [Screening Details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view) pages.
 
