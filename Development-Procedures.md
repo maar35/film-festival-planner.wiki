@@ -32,7 +32,7 @@ Functionality can be discovered by browsing through the menu structure, because 
 ### Documentation style
 Work in progress.
 
-- Each line of a list (ordered and unordered) should and with a period (`.`).
+- Each line of a list (ordered and unordered) should and with a period (`.`) unless only keywords are listed.
 
 In user stories:
 - Checkbox labels should *not* end in periods.
