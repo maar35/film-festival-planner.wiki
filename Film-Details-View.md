@@ -15,7 +15,7 @@ The Film Details page features the following:
 - Allow to manage [Alternative Titles](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#alternative-titles).
 
 ## Alternative titles
-If the film has alternatieve titles, these are listed as links above the simple details.
+If the film has [alternatieve titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film), these are listed as links above the simple details.
 There is a link to a page where alternate titles can be managed.
 
 When no alternative titles exist, the maintenance link wil be at the bottom of the page.
