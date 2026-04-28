@@ -11,7 +11,7 @@ Except [film Info](https://github.com/maar35/film-festival-planner/wiki/Film-Inf
 - Sequence Number (to be able to sort in any way)
 - [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
 - [Medium Category](https://github.com/maar35/film-festival-planner/wiki/medium-category)
-- [Reviewer @@@]()
+- [Reviewer](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page)
 - URL to the film's festival page
 
 ## Medium Category
