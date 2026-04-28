@@ -33,7 +33,7 @@ If the film is screened in one or more combination programs, the programs are li
 - Section
 - Subsection
 - Subsection description
-- Reviewer
+- [Reviewer](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page)
 - Medium category
 - Sort title
 - Title language
