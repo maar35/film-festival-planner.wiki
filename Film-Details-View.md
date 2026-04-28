@@ -12,7 +12,7 @@ The Film Details page features the following:
 - Display links to [combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#combination-programs) that screen the film when applicable.
 - An interactive list of the [screenings of the film](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#screened-films).
 - An interactive list of the [screenings of combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#screened-films) that screen the film when applicable.
-- Allow to manage [Alternative Titles](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#alternative-titles).
+- Allow to manage [alternative titles](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#alternative-titles).
 
 ## Alternative titles
 If the film has [alternatieve titles](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities#combine-titles-that-refer-to-the-same-film), these are listed as links above the simple details.
