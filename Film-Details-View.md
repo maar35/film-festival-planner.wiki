@@ -21,20 +21,20 @@ There is a link to a page where alternate titles can be managed.
 When no alternative titles exist, the maintenance link wil be at the bottom of the page.
 
 ## Screened films
-If the film is a combination program, it's screened films are listed as links.
+If the film is a combination program, it's [screened films](https://github.com/maar35/film-festival-planner/wiki/Film-Info#screened-films) are listed as links.
 
 ## Combination programs
-If the film is screened in one or more combination programs, the programs are listed as links.
+If the film is screened in one or more [combination programs](https://github.com/maar35/film-festival-planner/wiki/Film-Info#combination-programs), the programs are listed as links.
 
 ## Simple properties
 - Duration
-- Description
-- Article
+- [Description](https://github.com/maar35/film-festival-planner/wiki/Film-Info#short-description)
+- [Article](https://github.com/maar35/film-festival-planner/wiki/Film-Info#article)
 - Section
-- Subsection
+- [Subsection](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection)
 - Subsection description
 - [Reviewer](https://github.com/maar35/film-festival-planner/wiki/Reviewers#reviewers-page)
-- Medium category
+- [Medium category](https://github.com/maar35/film-festival-planner/wiki/Film#medium-category)
 - Sort title
 - Title language
 - Film ID (unique per festival)
