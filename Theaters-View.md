@@ -46,9 +46,9 @@ For use in the [Automatic Planner](https://github.com/maar35/film-festival-plann
 Each priority has a specific color, that is used in the [Day Schema](https://github.com/maar35/film-festival-planner/wiki/Day-Schema-View) to mark the screens.
 
 These are the priorities, each with its color:
-- High (Coral)
-- Low (PowderBlue)
-- No Go (SlateGray)
+- High ($\color{rgb(255,127,80)}{\textsf{Coral}}$)
+- Low ($\color{rgb(176,224,230)}{\textsf{PowderBlue}}$)
+- No Go ($\color{rgb(112,128,144)}{\textsf{SlateGray}}$)
 
 
 
