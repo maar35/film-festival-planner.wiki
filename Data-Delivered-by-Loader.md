@@ -21,7 +21,7 @@ The responsibility to read and process the data can be:
 | Sections list     | Per festival | Loader                | Django |
 | [Subsections](https://github.com/maar35/film-festival-planner/wiki/Film-Info#subsection) list | Per festival | Loader | Django |
 | Cities list       | Common       | `theater data dumper` | Django |
-| Theaters list     | Common       | `theater data dumper` | Django |
+| [Theaters](https://github.com/maar35/film-festival-planner/wiki/Theaters-View#theaters-view) list     | Common       | `theater data dumper` | Django |
 | Screens list      | Common       | `theater data dumper` | Django |
 | Screenings list   | Common       | Loader                | Django |
 | New cities list   | Common       | Loader                | `theater data loader` |
