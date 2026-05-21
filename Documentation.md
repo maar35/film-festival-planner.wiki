@@ -20,6 +20,7 @@ The Planner was entirely written in C#, but is being [migrated to Django](https:
 - Provide [film details](https://github.com/maar35/film-festival-planner/wiki/Film-Details-View#film-details-view) (deprecated C# version [here](https://github.com/maar35/film-festival-planner/wiki/Film-Info-Dialog-Responsibilities)).
 - Allow all registered film fans to [rate the films](https://github.com/maar35/film-festival-planner/wiki/Film-Rating-Dialog-Responsibilities).
 - Allow to [administrate filmfan availability](https://github.com/maar35/film-festival-planner/wiki/Menus-of-the-Planner#fan-availability).
+- Maintain [theaters](https://github.com/maar35/film-festival-planner/wiki/Theaters-View#theaters-view).
 - Provide [screening details](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#responsibilities-of-the-screening-details-view).
 - Manage [screening attendance statuses](https://github.com/maar35/film-festival-planner/wiki/Screening-Details-View#manage-attendance-statuses) of fans.
 - [Automatically plan screenings](https://github.com/maar35/film-festival-planner/wiki/Automatic-Planner) based on the ratings given by the film fans.
