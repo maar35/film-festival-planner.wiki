@@ -10,6 +10,7 @@ The daily screenings schema view supports:
 - Floating panel to navigate to other festival days.
 - Floating warning panel with link to the [Warnings view](https://github.com/maar35/film-festival-planner/wiki/Alerts#warnings-view).
 - Drop-down revealing details of the selected screening (if any).
+- Filtering screens, based on the [priority](https://github.com/maar35/film-festival-planner/wiki/Theaters-View#priorities) of their theaters.
 
 ## Screening appearance
 Each screening in the schema features:
